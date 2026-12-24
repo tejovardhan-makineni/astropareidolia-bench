@@ -1,0 +1,49 @@
+{
+  "title": "AstroPareidolia-Bench: A Multi-Cultural and Deep-Time Benchmark for Vertex-Constrained Shape Discovery on Celestial Point Clouds",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "description": "Multi-cultural and deep-time benchmark for vertex-constrained multi-hypothesis shape discovery on celestial point clouds, uniting 9,168 Hipparcos/Hipparcos-2/Pulkovo/Yale/Gaia DR3 stars (98.75% measured spectroscopic radial velocities), 39 sky-culture polyline collections (1,618 asterisms across 17 phylogenetic lineages), 169 target-agnostic multi-scale gnomonic sky patches (2,756 ground-truth instances), 450 connected planar Quick, Draw! medoid stick priors across 150 concepts, and N=22 blinded human forced-choice evaluations (1,320 paired judgments). Component-level licensing applies per LICENSE and croissant.json: MIT for benchmark code; CC-BY-4.0 for unified star catalog, target-agnostic patch schemas, Quick, Draw! templates, and anonymized survey data; and preserved upstream per-culture open licenses (CC-BY-SA-4.0/2.0, GPL-2.0-or-later, CC-BY-ND-4.0, CC-BY-NC-4.0, Public Domain) for Stellarium sky-culture polylines.",
+  "creators": [
+    {
+      "name": "Makineni, Tejo Vardhan",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Gontu, Harish",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Rahul, Kandula Gurudeep",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Thyadi, Abhi Sekhar",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Gajula, Meher",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Nagabothu, Abhiram",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Makineni, Pallavi",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Gauravarapu, Sai Krishna Ranjan",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "computational pareidolia",
+    "celestial point clouds",
+    "cultural astronomy",
+    "equivariant graph neural networks",
+    "vision-language models",
+    "Gaia DR3",
+    "Croissant"
+  ]
+}
