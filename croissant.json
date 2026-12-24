@@ -10,6 +10,7 @@
   "name": "AstroPareidolia-Bench",
   "version": "1.1.0",
   "url": "https://github.com/tejovardhan-makineni/astropareidolia-bench",
+  "sameAs": "https://doi.org/10.5281/zenodo.25616285",
   "description": "Multi-cultural and deep-time benchmark for vertex-constrained multi-hypothesis shape discovery on celestial point clouds, uniting 9,168 Hipparcos/Hipparcos-2/Pulkovo/Yale/Gaia DR3 stars (98.75% measured spectroscopic radial velocities), 39 non-empty sky-culture polyline collections (1,618 asterisms across 17 phylogenetic lineages), 169 target-agnostic multi-scale gnomonic sky patches (2,756 ground-truth instances across 24 sky sectors), and 450 connected planar Quick, Draw! medoid stick priors across 150 categories. Component-level licensing applies: MIT for benchmark code; CC-BY-4.0 for unified star catalog, target-agnostic patch metadata, and Quick, Draw! stick templates; and preserved upstream per-culture licenses (CC-BY-SA-4.0/2.0, GPL-2.0-or-later, CC-BY-ND-4.0, CC-BY-NC-4.0, Public Domain) for Stellarium sky-culture polylines.",
   "license": [
     "https://creativecommons.org/licenses/by/4.0/",

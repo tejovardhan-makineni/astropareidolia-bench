@@ -1,5 +1,7 @@
 # AstroPareidolia-Bench
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25616285.svg)](https://doi.org/10.5281/zenodo.25616285)
+
 **A Multi-Cultural and Deep-Time Benchmark for Vertex-Constrained Shape Discovery on Celestial Point Clouds**  
 *Target Venue: ACM SIGKDD 2027 — Datasets and Benchmarks Track (Cycle 2, Single-Blind)*
 
