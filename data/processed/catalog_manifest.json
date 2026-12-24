@@ -1,0 +1,24 @@
+{
+  "stellarium_commit": "2d80ce70984c14bba7da2d31a0f9b27e292861c9",
+  "total_stars": 9168,
+  "naked_eye_stars_v_le_6_5": 8972,
+  "faint_cultural_stars_v_gt_6_5": 196,
+  "faint_cultural_vmag_range": [
+    6.51,
+    9.73
+  ],
+  "yale_bsc_matched_stars": 8436,
+  "unmatched_bsc_binary_fallbacks": 102,
+  "gaia_dr3_kinematics_count": 7082,
+  "hipparcos2_i311_fallback_count": 1984,
+  "hipparcos1_bsc_fallback_count": 102,
+  "measured_rv_count_all": 9053,
+  "measured_rv_fraction_all": 0.9875,
+  "measured_rv_fraction_cultural_vertices": 0.9889,
+  "measured_rv_fraction_bright_v_le_3": 0.9944,
+  "cultural_vertices_referenced": 2532,
+  "cultural_vertices_resolved": 2529,
+  "cultural_vertex_resolution_rate": 0.99882,
+  "csv_sha256": "7d295adafb3d2a0975080f638fcb568709c5311883896489fa1dae2d2a540c08",
+  "parquet_sha256": "7e2ce04c117de7dd50372f60b43e29a38c2310f042486d2a6777eb3ed0c76b78"
+}

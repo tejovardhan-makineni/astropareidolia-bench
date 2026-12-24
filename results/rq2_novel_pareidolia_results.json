@@ -1,0 +1,599 @@
+{
+  "heldout_judges": {
+    "judge_metaclip": "ViT-B-16-quickgelu::metaclip_fullcc",
+    "judge_eva02": "EVA02-B-16::merged2b_s8b_b131k",
+    "judge_convnext": "convnext_base_w::laion2b_s13b_b82k"
+  },
+  "novelty_threshold_max_human_edge_iou": 0.35,
+  "edge_complexity_bounds": [
+    4,
+    12
+  ],
+  "num_eval_patches": 169,
+  "novel_shapes_per_patch_mean": 2.846,
+  "conditions": {
+    "Random_Planar_Subgraphs": {
+      "num_shapes": 296,
+      "mean_edges": 4.68,
+      "num_unique_concepts": 128,
+      "concept_coverage_fraction": 0.8533,
+      "concept_shannon_entropy_bits": 6.787,
+      "concept_entropy_normalized": 0.9389,
+      "top5_most_frequent_concepts": [
+        [
+          "rake",
+          7
+        ],
+        [
+          "truck",
+          7
+        ],
+        [
+          "giraffe",
+          6
+        ],
+        [
+          "frog",
+          6
+        ],
+        [
+          "mug",
+          6
+        ]
+      ],
+      "mean_3judge_top1": 0.018,
+      "mean_3judge_top5": 0.0518,
+      "mean_3judge_top5_ci95": [
+        0.0334,
+        0.0717
+      ],
+      "blind_interjudge_majority_top1_agreement": 0.5439,
+      "blind_interjudge_unanimous_top1_agreement": 0.1689,
+      "blind_interjudge_all3_top3_overlap": 0.5203,
+      "mean_3judge_peak_cosine": 0.3996,
+      "per_judge": {
+        "judge_metaclip": {
+          "top1_acc": 0.0236,
+          "top5_acc": 0.0439,
+          "top10_acc": 0.0709,
+          "mean_peak_cosine": 0.4371,
+          "mean_norm_entropy": 0.8324
+        },
+        "judge_eva02": {
+          "top1_acc": 0.0135,
+          "top5_acc": 0.0541,
+          "top10_acc": 0.0777,
+          "mean_peak_cosine": 0.2618,
+          "mean_norm_entropy": 0.8104
+        },
+        "judge_convnext": {
+          "top1_acc": 0.0169,
+          "top5_acc": 0.0574,
+          "top10_acc": 0.0777,
+          "mean_peak_cosine": 0.4998,
+          "mean_norm_entropy": 0.6442
+        }
+      },
+      "p_cluster_vs_astroweaver_top5": 0.0001
+    },
+    "Human_All_Cultural": {
+      "num_shapes": 1515,
+      "mean_edges": 6.43,
+      "num_unique_concepts": 117,
+      "concept_coverage_fraction": 0.78,
+      "concept_shannon_entropy_bits": 6.256,
+      "concept_entropy_normalized": 0.8655,
+      "top5_most_frequent_concepts": [
+        [
+          "bird",
+          103
+        ],
+        [
+          "fish",
+          65
+        ],
+        [
+          "star",
+          61
+        ],
+        [
+          "scorpion",
+          52
+        ],
+        [
+          "sailboat",
+          45
+        ]
+      ],
+      "mean_3judge_top1": 0.0158,
+      "mean_3judge_top5": 0.0645,
+      "mean_3judge_top5_ci95": [
+        0.0472,
+        0.0839
+      ],
+      "blind_interjudge_majority_top1_agreement": 0.4178,
+      "blind_interjudge_unanimous_top1_agreement": 0.0957,
+      "blind_interjudge_all3_top3_overlap": 0.338,
+      "mean_3judge_peak_cosine": 0.3975,
+      "per_judge": {
+        "judge_metaclip": {
+          "top1_acc": 0.0297,
+          "top5_acc": 0.0719,
+          "top10_acc": 0.1162,
+          "mean_peak_cosine": 0.4373,
+          "mean_norm_entropy": 0.8211
+        },
+        "judge_eva02": {
+          "top1_acc": 0.0073,
+          "top5_acc": 0.0515,
+          "top10_acc": 0.0957,
+          "mean_peak_cosine": 0.2641,
+          "mean_norm_entropy": 0.8023
+        },
+        "judge_convnext": {
+          "top1_acc": 0.0106,
+          "top5_acc": 0.07,
+          "top10_acc": 0.1248,
+          "mean_peak_cosine": 0.4911,
+          "mean_norm_entropy": 0.6525
+        }
+      },
+      "p_cluster_vs_astroweaver_top5": 0.0001
+    },
+    "Human_Concrete_Cultural": {
+      "num_shapes": 709,
+      "mean_edges": 6.63,
+      "num_unique_concepts": 59,
+      "concept_coverage_fraction": 0.3933,
+      "concept_shannon_entropy_bits": 5.184,
+      "concept_entropy_normalized": 0.7172,
+      "top5_most_frequent_concepts": [
+        [
+          "bird",
+          83
+        ],
+        [
+          "fish",
+          48
+        ],
+        [
+          "scorpion",
+          46
+        ],
+        [
+          "sailboat",
+          40
+        ],
+        [
+          "snake",
+          31
+        ]
+      ],
+      "mean_3judge_top1": 0.0282,
+      "mean_3judge_top5": 0.0907,
+      "mean_3judge_top5_ci95": [
+        0.0612,
+        0.1236
+      ],
+      "blind_interjudge_majority_top1_agreement": 0.4344,
+      "blind_interjudge_unanimous_top1_agreement": 0.1044,
+      "blind_interjudge_all3_top3_overlap": 0.3639,
+      "mean_3judge_peak_cosine": 0.3986,
+      "per_judge": {
+        "judge_metaclip": {
+          "top1_acc": 0.0592,
+          "top5_acc": 0.1171,
+          "top10_acc": 0.1693,
+          "mean_peak_cosine": 0.4383,
+          "mean_norm_entropy": 0.8218
+        },
+        "judge_eva02": {
+          "top1_acc": 0.0113,
+          "top5_acc": 0.0635,
+          "top10_acc": 0.1227,
+          "mean_peak_cosine": 0.2653,
+          "mean_norm_entropy": 0.8053
+        },
+        "judge_convnext": {
+          "top1_acc": 0.0141,
+          "top5_acc": 0.0917,
+          "top10_acc": 0.1608,
+          "mean_peak_cosine": 0.4923,
+          "mean_norm_entropy": 0.6393
+        }
+      },
+      "p_cluster_vs_astroweaver_top5": 0.0001
+    },
+    "M1s_Gestalt_SigLIP_Novel": {
+      "num_shapes": 653,
+      "mean_edges": 5.17,
+      "num_unique_concepts": 65,
+      "concept_coverage_fraction": 0.4333,
+      "concept_shannon_entropy_bits": 4.662,
+      "concept_entropy_normalized": 0.6449,
+      "top5_most_frequent_concepts": [
+        [
+          "crab",
+          104
+        ],
+        [
+          "snake",
+          81
+        ],
+        [
+          "boomerang",
+          63
+        ],
+        [
+          "triangle",
+          43
+        ],
+        [
+          "crocodile",
+          39
+        ]
+      ],
+      "mean_3judge_top1": 0.1046,
+      "mean_3judge_top5": 0.2552,
+      "mean_3judge_top5_ci95": [
+        0.2266,
+        0.2869
+      ],
+      "blind_interjudge_majority_top1_agreement": 0.4074,
+      "blind_interjudge_unanimous_top1_agreement": 0.0459,
+      "blind_interjudge_all3_top3_overlap": 0.2588,
+      "mean_3judge_peak_cosine": 0.3962,
+      "per_judge": {
+        "judge_metaclip": {
+          "top1_acc": 0.0995,
+          "top5_acc": 0.291,
+          "top10_acc": 0.4456,
+          "mean_peak_cosine": 0.4378,
+          "mean_norm_entropy": 0.8346
+        },
+        "judge_eva02": {
+          "top1_acc": 0.0873,
+          "top5_acc": 0.1975,
+          "top10_acc": 0.2925,
+          "mean_peak_cosine": 0.2646,
+          "mean_norm_entropy": 0.802
+        },
+        "judge_convnext": {
+          "top1_acc": 0.1271,
+          "top5_acc": 0.2772,
+          "top10_acc": 0.3798,
+          "mean_peak_cosine": 0.4862,
+          "mean_norm_entropy": 0.6924
+        }
+      },
+      "p_cluster_vs_astroweaver_top5": 0.0001
+    },
+    "M2_QuickDraw_CPD_Novel": {
+      "num_shapes": 765,
+      "mean_edges": 5.53,
+      "num_unique_concepts": 95,
+      "concept_coverage_fraction": 0.6333,
+      "concept_shannon_entropy_bits": 5.623,
+      "concept_entropy_normalized": 0.7779,
+      "top5_most_frequent_concepts": [
+        [
+          "lightning",
+          66
+        ],
+        [
+          "bathtub",
+          41
+        ],
+        [
+          "bench",
+          36
+        ],
+        [
+          "triangle",
+          34
+        ],
+        [
+          "cloud",
+          32
+        ]
+      ],
+      "mean_3judge_top1": 0.0558,
+      "mean_3judge_top5": 0.0915,
+      "mean_3judge_top5_ci95": [
+        0.0751,
+        0.1081
+      ],
+      "blind_interjudge_majority_top1_agreement": 0.4771,
+      "blind_interjudge_unanimous_top1_agreement": 0.1425,
+      "blind_interjudge_all3_top3_overlap": 0.4078,
+      "mean_3judge_peak_cosine": 0.4038,
+      "per_judge": {
+        "judge_metaclip": {
+          "top1_acc": 0.0601,
+          "top5_acc": 0.0915,
+          "top10_acc": 0.1451,
+          "mean_peak_cosine": 0.443,
+          "mean_norm_entropy": 0.8277
+        },
+        "judge_eva02": {
+          "top1_acc": 0.0497,
+          "top5_acc": 0.0837,
+          "top10_acc": 0.1359,
+          "mean_peak_cosine": 0.2638,
+          "mean_norm_entropy": 0.7974
+        },
+        "judge_convnext": {
+          "top1_acc": 0.0575,
+          "top5_acc": 0.0993,
+          "top10_acc": 0.149,
+          "mean_peak_cosine": 0.5048,
+          "mean_norm_entropy": 0.5896
+        }
+      },
+      "p_cluster_vs_astroweaver_top5": 0.0001
+    },
+    "M3b_SigLIP_Only_Novel": {
+      "num_shapes": 751,
+      "mean_edges": 6.62,
+      "num_unique_concepts": 84,
+      "concept_coverage_fraction": 0.56,
+      "concept_shannon_entropy_bits": 5.193,
+      "concept_entropy_normalized": 0.7184,
+      "top5_most_frequent_concepts": [
+        [
+          "crab",
+          109
+        ],
+        [
+          "boomerang",
+          74
+        ],
+        [
+          "triangle",
+          49
+        ],
+        [
+          "rake",
+          39
+        ],
+        [
+          "lobster",
+          37
+        ]
+      ],
+      "mean_3judge_top1": 0.1229,
+      "mean_3judge_top5": 0.2881,
+      "mean_3judge_top5_ci95": [
+        0.2591,
+        0.3155
+      ],
+      "blind_interjudge_majority_top1_agreement": 0.4048,
+      "blind_interjudge_unanimous_top1_agreement": 0.0812,
+      "blind_interjudge_all3_top3_overlap": 0.3675,
+      "mean_3judge_peak_cosine": 0.4021,
+      "per_judge": {
+        "judge_metaclip": {
+          "top1_acc": 0.1398,
+          "top5_acc": 0.3582,
+          "top10_acc": 0.5153,
+          "mean_peak_cosine": 0.4412,
+          "mean_norm_entropy": 0.8277
+        },
+        "judge_eva02": {
+          "top1_acc": 0.0972,
+          "top5_acc": 0.2157,
+          "top10_acc": 0.3276,
+          "mean_peak_cosine": 0.2652,
+          "mean_norm_entropy": 0.8165
+        },
+        "judge_convnext": {
+          "top1_acc": 0.1318,
+          "top5_acc": 0.2903,
+          "top10_acc": 0.4021,
+          "mean_peak_cosine": 0.4999,
+          "mean_norm_entropy": 0.6489
+        }
+      },
+      "p_cluster_vs_astroweaver_top5": 0.0049
+    },
+    "AstroWeaver_Novel_Discoveries": {
+      "num_shapes": 481,
+      "mean_edges": 4.6,
+      "num_unique_concepts": 71,
+      "concept_coverage_fraction": 0.4733,
+      "concept_shannon_entropy_bits": 4.93,
+      "concept_entropy_normalized": 0.6821,
+      "top5_most_frequent_concepts": [
+        [
+          "triangle",
+          53
+        ],
+        [
+          "crab",
+          52
+        ],
+        [
+          "snake",
+          43
+        ],
+        [
+          "boomerang",
+          40
+        ],
+        [
+          "lightning",
+          34
+        ]
+      ],
+      "mean_3judge_top1": 0.167,
+      "mean_3judge_top5": 0.3292,
+      "mean_3judge_top5_ci95": [
+        0.2993,
+        0.3604
+      ],
+      "blind_interjudge_majority_top1_agreement": 0.474,
+      "blind_interjudge_unanimous_top1_agreement": 0.1435,
+      "blind_interjudge_all3_top3_overlap": 0.4096,
+      "mean_3judge_peak_cosine": 0.3991,
+      "per_judge": {
+        "judge_metaclip": {
+          "top1_acc": 0.1538,
+          "top5_acc": 0.3742,
+          "top10_acc": 0.5198,
+          "mean_peak_cosine": 0.4385,
+          "mean_norm_entropy": 0.8276
+        },
+        "judge_eva02": {
+          "top1_acc": 0.1538,
+          "top5_acc": 0.262,
+          "top10_acc": 0.3493,
+          "mean_peak_cosine": 0.2647,
+          "mean_norm_entropy": 0.7975
+        },
+        "judge_convnext": {
+          "top1_acc": 0.1933,
+          "top5_acc": 0.3514,
+          "top10_acc": 0.4511,
+          "mean_peak_cosine": 0.494,
+          "mean_norm_entropy": 0.6398
+        }
+      }
+    },
+    "M4c_Gemini_25_Pro_Novel": {
+      "num_shapes": 498,
+      "mean_edges": 6.61,
+      "num_unique_concepts": 20,
+      "concept_coverage_fraction": 0.1333,
+      "concept_shannon_entropy_bits": 3.239,
+      "concept_entropy_normalized": 0.4481,
+      "top5_most_frequent_concepts": [
+        [
+          "spoon",
+          120
+        ],
+        [
+          "crown",
+          83
+        ],
+        [
+          "triangle",
+          67
+        ],
+        [
+          "boomerang",
+          54
+        ],
+        [
+          "cup",
+          45
+        ]
+      ],
+      "mean_3judge_top1": 0.0763,
+      "mean_3judge_top5": 0.1613,
+      "mean_3judge_top5_ci95": [
+        0.1369,
+        0.1864
+      ],
+      "blind_interjudge_majority_top1_agreement": 0.3936,
+      "blind_interjudge_unanimous_top1_agreement": 0.0743,
+      "blind_interjudge_all3_top3_overlap": 0.2811,
+      "mean_3judge_peak_cosine": 0.399,
+      "per_judge": {
+        "judge_metaclip": {
+          "top1_acc": 0.0462,
+          "top5_acc": 0.1446,
+          "top10_acc": 0.2088,
+          "mean_peak_cosine": 0.4418,
+          "mean_norm_entropy": 0.8282
+        },
+        "judge_eva02": {
+          "top1_acc": 0.0743,
+          "top5_acc": 0.1506,
+          "top10_acc": 0.1888,
+          "mean_peak_cosine": 0.263,
+          "mean_norm_entropy": 0.8059
+        },
+        "judge_convnext": {
+          "top1_acc": 0.1084,
+          "top5_acc": 0.1888,
+          "top10_acc": 0.2851,
+          "mean_peak_cosine": 0.4923,
+          "mean_norm_entropy": 0.6484
+        }
+      },
+      "p_cluster_vs_astroweaver_top5": 0.0001
+    },
+    "M4d_GPT_4o_Novel": {
+      "num_shapes": 445,
+      "mean_edges": 5.42,
+      "num_unique_concepts": 7,
+      "concept_coverage_fraction": 0.0467,
+      "concept_shannon_entropy_bits": 2.025,
+      "concept_entropy_normalized": 0.2802,
+      "top5_most_frequent_concepts": [
+        [
+          "fish",
+          159
+        ],
+        [
+          "sailboat",
+          126
+        ],
+        [
+          "tent",
+          121
+        ],
+        [
+          "bird",
+          14
+        ],
+        [
+          "triangle",
+          13
+        ]
+      ],
+      "mean_3judge_top1": 0.0165,
+      "mean_3judge_top5": 0.1139,
+      "mean_3judge_top5_ci95": [
+        0.0913,
+        0.1369
+      ],
+      "blind_interjudge_majority_top1_agreement": 0.6247,
+      "blind_interjudge_unanimous_top1_agreement": 0.2382,
+      "blind_interjudge_all3_top3_overlap": 0.6022,
+      "mean_3judge_peak_cosine": 0.408,
+      "per_judge": {
+        "judge_metaclip": {
+          "top1_acc": 0.0247,
+          "top5_acc": 0.1326,
+          "top10_acc": 0.2112,
+          "mean_peak_cosine": 0.4424,
+          "mean_norm_entropy": 0.7812
+        },
+        "judge_eva02": {
+          "top1_acc": 0.0112,
+          "top5_acc": 0.0787,
+          "top10_acc": 0.1416,
+          "mean_peak_cosine": 0.2628,
+          "mean_norm_entropy": 0.7452
+        },
+        "judge_convnext": {
+          "top1_acc": 0.0135,
+          "top5_acc": 0.1303,
+          "top10_acc": 0.1798,
+          "mean_peak_cosine": 0.5189,
+          "mean_norm_entropy": 0.4749
+        }
+      },
+      "p_cluster_vs_astroweaver_top5": 0.0001
+    }
+  },
+  "human_micro_survey_pack": {
+    "num_survey_items": 60,
+    "unique_ai_concepts_in_survey": 25,
+    "status": "open_source_replication_kit_unexecuted",
+    "csv_path": "human_eval/stimuli_60_items.csv",
+    "html_path": "human_eval/survey_sheet.html",
+    "internal_answer_key_path": "results/human_eval_answer_key_internal.json"
+  }
+}

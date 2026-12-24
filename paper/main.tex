@@ -1,0 +1,474 @@
+\documentclass[sigconf]{acmart}
+
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{xcolor}
+
+\settopmatter{printacmref=false,printfolios=true,authorsperrow=4}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\acmConference[KDD '27]{Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining}{August 1--5, 2027}{San Jose, CA, USA}
+\acmYear{2027}
+\emergencystretch=1.8em
+
+\begin{document}
+
+\title[AstroPareidolia-Bench: Multi-Cultural Shape Discovery on Celestial Point Clouds]{AstroPareidolia-Bench: A Multi-Cultural and Deep-Time Benchmark for Vertex-Constrained Shape Discovery on Celestial Point Clouds}
+
+\author{Tejo Vardhan Makineni}
+\affiliation{%
+  \institution{Independent Researcher}
+  \country{United States}
+}
+\email{makinenitejovardhan@gmail.com}
+
+\author{Harish Gontu}
+\affiliation{%
+  \institution{Independent Researcher}
+  \country{United States}
+}
+\email{harishgontu@gmail.com}
+
+\author{Kandula Gurudeep Rahul}
+\authornote{Equal contribution (listed in randomized order).}
+\affiliation{%
+  \institution{Independent Researcher}
+  \country{India}
+}
+\email{kgurudeeprahul@gmail.com}
+
+\author{Abhi Sekhar Thyadi}
+\authornotemark[1]
+\affiliation{%
+  \institution{Independent Researcher}
+  \country{India}
+}
+\email{abhisekharthyadi@gmail.com}
+
+\author{Meher Gajula}
+\authornotemark[1]
+\affiliation{%
+  \institution{Independent Researcher}
+  \country{United States}
+}
+\email{gajula.meher@gmail.com}
+
+\author{Abhiram Nagabothu}
+\authornotemark[1]
+\affiliation{%
+  \institution{Independent Researcher}
+  \country{India}
+}
+\email{abhi.nagabothu@gmail.com}
+
+\author{Pallavi Makineni}
+\authornotemark[1]
+\affiliation{%
+  \institution{Independent Researcher}
+  \country{United States}
+}
+\email{makinenipallavi@gmail.com}
+
+\author{Sai Krishna Ranjan Gauravarapu}
+\authornotemark[1]
+\affiliation{%
+  \institution{Independent Researcher}
+  \country{United States}
+}
+\email{gskranjan@gmail.com}
+
+\renewcommand{\shortauthors}{Makineni et al.}
+
+\begin{CCSXML}
+<ccs2012>
+   <concept>
+       <concept_id>10010147.10010178.10010224.10010225</concept_id>
+       <concept_desc>Computing methodologies~Scene understanding</concept_desc>
+       <concept_significance>500</concept_significance>
+   </concept>
+   <concept>
+       <concept_id>10002951.10003227.10003351</concept_id>
+       <concept_desc>Information systems~Data mining</concept_desc>
+       <concept_significance>500</concept_significance>
+   </concept>
+   <concept>
+       <concept_id>10010405.10010432.10010435</concept_id>
+       <concept_desc>Applied computing~Astronomy</concept_desc>
+       <concept_significance>300</concept_significance>
+   </concept>
+</ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Computing methodologies~Scene understanding}
+\ccsdesc[500]{Information systems~Data mining}
+\ccsdesc[300]{Applied computing~Astronomy}
+
+\begin{abstract}
+Across millennia, human societies have observed identical night-sky star fields and connected them into distinct semantic stick figures, interpreting the same southern ecliptic stars as \emph{Sagittarius}, \emph{The Teapot}, \emph{Scorpius}, or \emph{Manaiakalani} (\emph{M\={a}ui's Fishhook}). Existing machine learning paradigms fail at this \emph{vertex-constrained multi-hypothesis shape discovery} task: multimodal large language models break JSON schemas, draw self-crossing lines on over half of sky charts, and hallucinate nonexistent star IDs, whereas spatial graph partitioners emit only a single unlabelled topology per point cloud and ignore how Earth's $25{,}772$-year axial precession and 3D stellar motion reshape the sky over time. We introduce \textsc{AstroPareidolia-Bench}, an open benchmark uniting $9{,}168$ stars from Hipparcos and ESA Gaia DR3 ($98.75\%$ with measured 3D spectroscopic radial velocities; $99.88\%$ cultural vertex coverage) with $1{,}618$ deduplicated human asterisms across $39$ sky-culture collections ($17$ cognate-clean historical lineages), projected onto $169$ target-agnostic gnomonic sky patches ($2{,}756$ ground-truth instances) alongside $450$ planar \emph{Quick, Draw!} shape priors across $150$ concepts. Benchmarking five model families, we propose \textsc{AstroWeaver}, which pairs a rotation-equivariant Graph Neural Network trained on held-out cultural lineages with background-calibrated contrastive beam search. First, on held-out cultural lineages, \textsc{AstroWeaver} reaches $0.295$ Edge-F1 with $100.0\%$ planarity and $0.0\%$ invalid edges, matching perceptual Gestalt trees ($0.316$) at $2.8\times$ better star-brightness fidelity ($0.053$ vs.\ $0.149$ KL) while outperforming template registration ($0.220$), contrastive VLM search ($0.189\text{--}0.193$), frontier multimodal APIs (\texttt{GPT-4o} $0.140$, \texttt{Gemini-2.5-Pro} $0.201$), and open-weight multimodal LLMs ($0.026\text{--}0.062$). Second, going beyond historical recovery, three held-out vision judges (\texttt{MetaCLIP}, \texttt{EVA02-CLIP}, \texttt{ConvNeXt}) blindly audit $481$ novel, non-overlapping shapes discovered by \textsc{AstroWeaver} across $71$ concepts, where \textsc{AstroWeaver} leads every judge ($32.9\%$ Top-5 recognition vs.\ $28.8\%$ for \texttt{SigLIP}-only search, $25.5\%$ for post-hoc \texttt{Gestalt+SigLIP}, and $11.4\%\text{--}16.1\%$ for frontier APIs), corroborated by $N=22$ blinded human participants ($1{,}320$ paired judgments; $79.3\%$ decisive preference over concrete cultural constellations across $51/60$ items). Third, propagating IAU axial precession ($1026\text{--}3026\text{ CE}$) and $\pm 50\text{ kyr}$ 3D kinematics reveals $74.2\%$ millennial fixed-window star turnover ($91.7\%$ Top-1 concept shift) and a $40.11\text{-kyr}$ median topological half-life across $601$ human asterisms, matched by \textsc{AstroWeaver} ($39.59\text{ kyr}$ half-life and $92.4\%$ $+50\text{-kyr}$ planarity survival). Code, Croissant metadata, and human survey data: \url{https://github.com/tejovardhan-makineni/astropareidolia-bench}.
+\end{abstract}
+
+\keywords{Computational Pareidolia, Celestial Point Clouds, Cultural Astronomy, Equivariant Graph Neural Networks, Vision-Language Models, Gaia DR3}
+
+\maketitle
+
+\section{Introduction}
+\label{sec:intro}
+
+Constellations and observational asterisms represent humanity's longest-running natural experiment in geometric pareidolia: projecting semantic line-graphs onto sparse point clouds~\cite{kemp2022perceptual,zotti2021stellarium}. Unlike photographs with continuous edges, the naked-eye sky presents $\sim 9{,}000$ point sources ($V \le 6.5$) without physical segments~\cite{hoffleit1991bsc,vanleeuwen2007hip2}. Facing identical stars, independent societies built divergent topologies (Figure~\ref{fig:hero}): along the southern ecliptic, Greco-Roman cartographers traced \emph{Sagittarius} and \emph{Scorpius}, modern observers isolate the \emph{Teapot}, and Polynesian navigators trace \emph{Manaiakalani} (\emph{M\={a}ui's Fishhook})~\cite{zotti2021stellarium,kemp2022comparing}. Moreover, luni-solar axial precession ($\sim 25{,}772$-yr period, $13.94^\circ/\text{kyr}$) rotates fixed calendar windows across epochs ($1026\text{--}3026\text{ CE}$)~\cite{capitaine2003precession}, while 3D stellar motions deform constellations over $\pm 50{,}000$ years~\cite{gaia2023dr3,gontcharov2006pulkovo}.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.63\textwidth]{figures/fig1_hero_pareidolia.pdf}
+  \caption{Multi-hypothesis vertex-constrained pareidolia on an identical $35^\circ \times 35^\circ$ southern ecliptic tangent-plane star field (\texttt{patch\_35deg\_\allowbreak scorpius\_hook}) in \textsc{AstroPareidolia-Bench}. (a, b) Greco-Roman \emph{Scorpion} ($|E|=12$) and Hawaiian \emph{Manaiakalani / The Chief's Fishline} ($|E|=13$) share $13$ bright catalog vertices while differing in claw-versus-hook topology. (c, d) Enforcing strict Vertex-Locking ($4 \le |\hat{E}| \le 12$) and $\mathrm{Edge\text{-}IoU} \le 0.35$ against all human traditions on the patch, out-of-cluster \textsc{AstroWeaver} discovers additional planar figures (\emph{Lightning}, $|E|=5$; \emph{Snake}, $|E|=9$) audited blindly by three held-out vision backbones.}
+  \label{fig:hero}
+\end{figure*}
+
+Formalizing celestial shape discovery exposes limitations in two prevailing computational paradigms and yields a contamination-controlled testbed for spatial graph mining:
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\topsep}{2pt}
+  \item \textbf{Single-Partition Gestalt Models vs.\ Multi-Hypothesis Iconicity:} Cognitive grouping models~\cite{kemp2022perceptual} show that Gestalt proximity and brightness explain why disparate cultures cluster bright neighborhoods (such as Scorpius's tail or the Big Dipper). However, proximity-brightness Minimum Spanning Trees (MSTs) and Gabriel graphs~\cite{gabriel1969new} partition stars without visual-shape guidance; even when labeled post-hoc by contrastive encoders, single-partition trees underperform on novel multi-hypothesis pareidolia over shared coordinates.
+  \item \textbf{Generative \& Contrastive VLMs vs.\ Geometric Constraints:} Recent pareidolia probes~\cite{hamilton2024faces,chen2026pareidolia} evaluate dense 2D pixel grids rather than discrete spatial graphs. When multimodal LLMs connect Set-of-Mark numbered stars~\cite{yang2023som} on anonymized sky charts, $2.2\text{B--}3\text{B}$ open-weight models~\cite{bai2025qwen25vl,marafioti2025smolvlm} exhibit severe JSON schema fragility, $>50\%$ self-crossing subgraphs, and visual-only index hallucinations, whereas frontier APIs (\texttt{GPT-4o}~\cite{hurst2024gpt4o}, \texttt{Gemini-2.5-Pro}~\cite{comanici2025gemini25}) resolve JSON formatting yet connect faint background stars ($7.4\times\text{--}9.1\times$ worse brightness KL) and collapse onto narrow lexical attractors, and unregularized search over \texttt{CLIP}~\cite{radford2021clip} or \texttt{SigLIP}~\cite{zhai2023siglip} degrades brightness fidelity.
+\end{enumerate}
+Beyond cultural astronomy, anonymized tangent-plane star fields strip pretraining coordinate cues while sharing the exact structure of \emph{vertex-locked subgraph discovery} across knowledge discovery tasks, including 3D pharmacophore motif extraction, LiDAR landmark topology inference, and geospatial infrastructure mining.
+
+\begin{table*}[t]
+  \caption{Comparison of \textsc{AstroPareidolia-Bench} against prior cultural astronomy, sketch, and pareidolia resources.}
+  \label{tab:benchmark_comparison}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{0pt}
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}
+    \toprule
+    \textbf{Resource} & \textbf{Modality} & \textbf{Lineages} & \textbf{Multi-Hyp.\ GT} & \textbf{Vertex-Lock} & \textbf{Blind Judges} & \textbf{Deep-Time} \\
+    \midrule
+    Quick, Draw!~\cite{ha2018sketchrnn} & 2D Strokes & Global crowd (1) & No (1/sketch) & No (free XY) & No & No \\
+    FacesInThings~\cite{hamilton2024faces} & 2D Photos & Crowd boxes & Boxes only & No (pixels) & Detector check & No \\
+    Stellarium~\cite{zotti2021stellarium} & Sky Polylines & 38 Poly.\ + 1 Rast. & Raw files & Raw HIP IDs & No benchmark & Static J2000 \\
+    Kemp et al.~\cite{kemp2022perceptual} & Star Clusters & 27 Traditions & Region overlap & Clusters only & No semantic eval & Static J2000 \\
+    \midrule
+    \textbf{\textsc{AstroPareidolia-Bench}} & \textbf{3D + TAN} & \textbf{39 Coll.\ (17 Fam.)} & \textbf{Yes ($10.4\text{--}20.9$/p.)} & \textbf{Strict ($9{,}168$)} & \textbf{3 VLMs + Human ($N=22$)} & \textbf{1026--3026 \& $\pm 50\text{ kyr}$} \\
+    \bottomrule
+  \end{tabular*}
+\end{table*}
+
+We present \textsc{Astro\-Pareidolia-\allowbreak Bench} (Table~\ref{tab:benchmark_comparison}) and \textsc{Astro\-Weaver} (Figure~\ref{fig:pipeline}) to answer three research questions:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\topsep}{2pt}
+  \item \textbf{RQ1 (Cross-Cultural Recovery):} Given target-agnostic $(\alpha, \delta, V)$ star fields, which paradigms best recover held-out cultural lineages without vertex hallucination or cognate leakage?
+  \item \textbf{RQ2 (Novel Computational Pareidolia):} Can constrained neuro-symbolic pipelines discover diverse, non-overlapping shapes ($4 \le |\hat{E}| \le 12$, $\mathrm{Edge\text{-}\allowbreak IoU} \le 0.35$) on identical star patches that generalize across strictly held-out blind vision architectures and blinded human observers?
+  \item \textbf{RQ3 (Spatio-Temporal Drift Across Epochs):} How do millennial axial precession ($1026\text{--}3026\text{ CE}$) and $\pm 50{,}000$-year 3D stellar kinematics reshape visible star sets, dominant concepts, and $SO(2)$ topological survival?
+\end{itemize}
+
+Our primary contributions are:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\topsep}{2pt}
+  \item \textbf{Multi-Cultural \& 3D Kinematic Benchmark (Section~\ref{sec:dataset}):} Unifying $9{,}168$ Hipparcos, Hipparcos-2~\cite{vanleeuwen2007hip2}, Pulkovo RV~\cite{gontcharov2006pulkovo}, Yale BSC~\cite{hoffleit1991bsc}, and ESA Gaia DR3~\cite{gaia2023dr3} stars ($98.75\%$ measured RVs; $99.88\%$ vertex coverage) with $1{,}618$ asterisms across $39$ collections ($17$ cognate-clean lineages), $169$ target-agnostic $20^\circ/\allowbreak 35^\circ$ patches ($2{,}756$ instances across $24$ sky sectors), and $450$ planar RDP~\cite{douglas1973rdp} \emph{Quick, Draw!} medoids across $150$ classes.
+  \item \textbf{Five-Family Suite \& \textsc{Astro\-Weaver} (Section~\ref{sec:models}):} Full evaluation across Gestalt trees (\texttt{M1}, post-hoc \texttt{M1s}), CPD/\allowbreak Procrustes registration (\texttt{M2}), MCTS+genetic VLM search (\texttt{M3a}, \texttt{M3b}), and open-weight plus frontier MLLMs (\texttt{M4a}--\texttt{M4d}) against \textsc{Astro\-Weaver} (\texttt{M5}), pairing an out-of-cluster $E(2)$-equivariant GNN link prior with calibrated \texttt{SigLIP} beam search.
+  \item \textbf{3-Judge Audit, Human Study \& Deep-Time Drift (Section~\ref{sec:experiments}):} Auditing novel pareidolia across three held-out vision backbones (\texttt{MetaCLIP-\allowbreak B/16}~\cite{xu2024metaclip}, \texttt{EVA02-\allowbreak CLIP-\allowbreak B/16}~\cite{sun2023eva}, \texttt{ConvNeXt-\allowbreak Base-w}~\cite{liu2022convnext}) and $N=22$ blinded human raters ($1{,}320$ paired judgments), alongside $SO(2)$ half-lives ($\tau_{1/2}$) across $601$ cultural asterisms over $\pm 50\text{ kyr}$ 3D motion.
+\end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Cultural Astronomy and Perceptual Grouping.}
+Skyscape archaeology shows how societies encode navigation routes, calendars, and oral narratives into star graphs~\cite{zotti2021stellarium,kemp2022comparing}, with Stellarium curating open Hipparcos polylines across global traditions~\cite{zotti2021stellarium}. Across $27$ traditions, Kemp et al.~\cite{kemp2022perceptual} showed that proximity-brightness grouping explains recurring star clusters (e.g., Big Dipper, Pleiades), but evaluated unlabelled cluster overlap at static J2000 rather than synthesizing labeled, multi-hypothesis topologies across deep time.
+
+\paragraph{Computational Pareidolia, Sketch Priors, and Multimodal VLMs\@.}
+Google \emph{Quick, Draw!}~\cite{ha2018sketchrnn} captures human low-stroke abstractions in continuous 2D space, while \textsc{CLIPasso}~\cite{vinker2022clipasso} optimizes continuous B\'{e}zier stroke control points via differentiable \texttt{CLIP}~\cite{radford2021clip} guidance, which cannot be applied directly when vertices are locked to physical point coordinates (motivating our discrete \texttt{M3} subgraph search). In natural imagery, \textsc{FacesInThings}~\cite{hamilton2024faces} benchmarks 2D face pareidolia, and Chen et al.~\cite{chen2026pareidolia} use ambiguous pareidolic stimuli to diagnose semantic overactivation and false-positive attractor bias in vision encoders (\texttt{SigLIP}~\cite{zhai2023siglip}, \texttt{MetaCLIP}~\cite{xu2024metaclip}, \texttt{EVA-CLIP}~\cite{sun2023eva}). For generative multimodal LLMs (\texttt{Qwen2.5-VL}~\cite{bai2025qwen25vl}, \texttt{SmolVLM}~\cite{marafioti2025smolvlm}, \texttt{GPT-4o}~\cite{hurst2024gpt4o}, \texttt{Gemini 2.5}~\cite{comanici2025gemini25}), Set-of-Mark (SoM) visual prompting~\cite{yang2023som} overlays alphanumeric tags onto segmented objects to aid spatial grounding; our \texttt{M4} suite extends SoM tags to unsegmented sparse point clouds, exposing failure modes across scale from schema fragility to faint-star over-partitioning.
+
+\paragraph{Geometric Registration and Equivariant Graph Learning.}
+Point-template alignment uses RANSAC~\cite{fischler1981ransac}, Procrustes, and Coherent Point Drift (CPD)~\cite{myronenko2010cpd}, while $E(n)$-equivariant GNNs (EGNNs)~\cite{satorras2021egnn} preserve edge invariance under rotations, reflections, and translations. \textsc{AstroWeaver} learns perceptual link priors via an $E(2)$-equivariant network over Gestalt invariants~\cite{wertheimer1923laws,gabriel1969new} paired with calibrated contrastive beam search.
+
+\section{Dataset and Curation Methodology}
+\label{sec:dataset}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.66\textwidth]{figures/fig2_pipeline_architecture.pdf}
+  \caption{End-to-end data engineering, out-of-cluster \textsc{AstroWeaver} discovery, and non-circular evaluation architecture of \textsc{AstroPareidolia-Bench}. Strict separation is enforced between search backbones (\texttt{SigLIP-SO400M}, \texttt{CLIP-ViT-L/14}) and the three held-out blind evaluation judges (\texttt{MetaCLIP-B/16}, \texttt{EVA02-CLIP-B/16}, \texttt{ConvNeXt-Base-w}).}
+  \label{fig:pipeline}
+\end{figure*}
+
+All four layers of \textsc{Astro\-Pareidolia-\allowbreak Bench} build deterministically from public archives via \texttt{reproduce.sh} (\url{https://github.com/tejovardhan-makineni/astropareidolia-bench}), documented with Datasheets~\cite{gebru2021datasheets} and MLCommons Croissant 1.0 JSON-LD~\cite{akhtar2024croissant} in \texttt{croissant.json} and \texttt{dataset\_\allowbreak card.md} (Table~\ref{tab:dataset_stats}). Component-level licensing enforces \texttt{MIT} for code, \texttt{CC-BY-4.0} for schemas, target-agnostic sky patches, the unified star catalog, \emph{Quick, Draw!} stick priors, and anonymized survey responses, and preserved upstream per-culture licenses (\texttt{CC-BY-\allowbreak SA-4.0}/\texttt{2.0}, \texttt{GPL-2.0-\allowbreak or-later}, \texttt{CC-BY-\allowbreak ND-4.0}, \texttt{CC-BY-\allowbreak NC-4.0}, \texttt{Public Domain}) in \texttt{skycultures\_\allowbreak asterisms.json}.
+
+\subsection{Unified 3D Kinematic Star Catalog}
+We retrieve Johnson $V$ and $B-V$ photometry from the ESA Hipparcos Main Catalog (\texttt{I/239/\allowbreak hip\_main}), retaining all naked-eye stars ($V \le 6.5$, $8{,}972$ stars) plus $196$ fainter Hipparcos vertices ($6.51 \le V \le 9.73$) referenced by fine historical sky cultures. We cross-match all Hipparcos IDs against the ESA Gaia DR3 archive~\cite{gaia2023dr3} (\texttt{gaiadr3.\allowbreak hipparcos2\_\allowbreak best\_\allowbreak neighbour} with no magnitude cutoff, yielding $7{,}082$ micro-arcsecond astrometric and Gaia RVS solutions). For bright CCD-saturated and multiple systems absent from Gaia's single-star neighbor table, our pipeline hierarchically falls back to the Hipparcos New Reduction (\texttt{I/311/hip2}, $1{,}984$ stars)~\cite{vanleeuwen2007hip2} and Yale Bright Star Catalog (\texttt{V/50/catalog}, $8{,}436$ matched HR stars including $102$ close binary fallback entries)~\cite{hoffleit1991bsc}, while integrating spectroscopic radial velocities from Pulkovo (\texttt{III/252/table8})~\cite{gontcharov2006pulkovo} and \texttt{V/50} \texttt{RadVel}. Propagated to ICRS J2000.0, the $9{,}168$-star catalog provides measured spectroscopic radial velocities for $9{,}053$ stars ($98.75\%$ overall; $99.44\%$ for $V \le 3.0$) and resolves $2{,}529 / 2{,}532$ cultural Hipparcos vertices ($99.882\%$; SHA-256 checksums in \texttt{catalog\_\allowbreak manifest.json}).
+
+\begin{table}[t]
+  \caption{Composition of \textsc{AstroPareidolia-Bench} across regions, lineages, and target-agnostic sky patches ($^\dagger$\texttt{greco\_\allowbreak roman\_\allowbreak western} spans Europe, Asia [\texttt{chinese\_\allowbreak contemporary}], and Middle East [\texttt{arabic\_\allowbreak al-sufi}], yielding $17$ unique global lineages).}
+  \label{tab:dataset_stats}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{0pt}
+  \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+    \toprule
+    \textbf{Geographic / Corpus Slice} & \textbf{Coll.} & \textbf{Fam.} & \textbf{Graphs} & \textbf{$|E| \ge 3$} \\
+    \midrule
+    Asia (Chinese, Indian, Korean) & 9 & 5 & 632 & 428 \\
+    Europe (IAU, Norse, Sami, Folk) & 12 & 5 & 583 & 494 \\
+    Middle East (Al-Sufi, Egyptian) & 5 & 3 & 279 & 175 \\
+    Oceania (Hawaiian, M\={a}ori, Boorong) & 5 & 2 & 63 & 47 \\
+    Americas (Navajo, Aztec, Inuit) & 8 & 4 & 61 & 52 \\
+    \midrule
+    \textbf{Total Polyline Corpus} & \textbf{39} & \textbf{17$^\dagger$} & \textbf{1,618} & \textbf{1,196} \\
+    \midrule
+    \multicolumn{5}{l}{\emph{Target-Agnostic Sky-Patch Benchmark \& Prior Bank}} \\
+    Fine ($20^\circ \times 20^\circ$, mean $60.8$ stars) & \multicolumn{2}{r}{$74$ patches} & \multicolumn{2}{r}{$10.38$ GTs/p.} \\
+    Wide ($35^\circ \times 35^\circ$, mean $85.4$ stars) & \multicolumn{2}{r}{$95$ patches} & \multicolumn{2}{r}{$20.93$ GTs/p.} \\
+    Total Patch GT Instances & \multicolumn{2}{r}{$169$ patches} & \multicolumn{2}{r}{$2{,}756$ inst.} \\
+    Planar Quick, Draw! Medoids & \multicolumn{2}{r}{$150$ classes} & \multicolumn{2}{r}{$450$ ($5\text{--}15$ V)} \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\subsection{Multi-Cultural Ground Truth, Cognate-Clean Lineages, and Sky Patches}
+We ingest \texttt{stellarium-\allowbreak skycultures} at pinned commit \texttt{2d80ce\allowbreak 70984c}~\cite{zotti2021stellarium}. Of $39$ upstream directories, $38$ define Hipparcos polylines while \texttt{kamilaroi} defines raster-only dark-cloud imagery ($0$ polylines, documented and excluded from polyline counts). Separating official IAU 88 constellations (\texttt{western}) from $63$ deduplicated non-helper observational asterisms (\texttt{western\_\allowbreak asterisms}, stripping \texttt{is\_\allowbreak ray\_\allowbreak helper: true} guide rays and split-panel duplicates) yields $39$ non-empty polyline collections and $1{,}618$ canonical undirected graphs ($1{,}196$ with $|E| \ge 3$; $1{,}011$ with $|E| \ge 4$).
+
+\paragraph{Phylogenetic Split \& Cognate Hygiene.}
+To eliminate historical cognate leakage under Leave-One-Culture-Family-Out (\texttt{LOCFO}) splits, we assign all $39$ collections to $17$ phylogenetic \texttt{culture\_\allowbreak family} lineages based on documented astro-historical transmission: modern IAU-derived \texttt{chinese\_\allowbreak contemporary}, Al-Sufi's Ptolemaic \texttt{arabic\_\allowbreak al-sufi}, \texttt{western\_\allowbreak asterisms}, \texttt{ruelle}, and \texttt{western\_*} are grouped together in \texttt{greco\_\allowbreak roman\_\allowbreak western}, while Chinese-derived \texttt{japanese\_\allowbreak moon\_\allowbreak stations} joins \texttt{chinese} and \texttt{korean} in \texttt{sinosphere}. Furthermore, during \texttt{LOCFO} training we purge any remaining cross-family graph whose physical Hipparcos edge set has $\mathrm{Edge\text{-}IoU} \ge 0.50$ with any held-out lineage graph.
+
+\paragraph{Target-Agnostic Multi-Scale Gnomonic Patches.}
+We tile the sphere via Fibonacci-sphere centers plus $24$ ecliptic/circumpolar landmarks (minimum center separation $0.32\,\mathrm{FOV}$) at $20^\circ \times 20^\circ$ ($V \le 6.25$, cap $68$ brightest stars) and $35^\circ \times 35^\circ$ ($V \le 5.85$, cap $88$ brightest stars), with \emph{zero conditioning on cultural vertex membership}. Projecting $(\alpha, \delta)$ around $(\alpha_0, \delta_0)$ via East-left, North-up FITS \texttt{TAN} intermediate gnomonic degrees ($\cos c > 0.15$):
+\begin{equation}
+  \begin{aligned}
+    x_{\mathrm{deg}} &= -\frac{180}{\pi}\frac{\cos\delta\sin(\alpha-\alpha_0)}{\cos c}, \\
+    y_{\mathrm{deg}} &= \frac{180}{\pi}\frac{\cos\delta_0\sin\delta - \sin\delta_0\cos\delta\cos(\alpha-\alpha_0)}{\cos c},
+  \end{aligned}
+  \label{eq:gnomonic}
+\end{equation}
+clipped to $|x_{\mathrm{deg}}|, |y_{\mathrm{deg}}| \le \mathrm{FOV}/2$ and normalized by $\mathrm{FOV}/2$ into $[-1, 1]^2$, we retain patches hosting $\ge 3$ cultural subgraphs across $\ge 2$ lineages. This yields $169$ benchmark patches ($74$ at $20^\circ$, $95$ at $35^\circ$; $2{,}756$ GT instances) partitioned into $24$ disjoint celestial sectors ($8\text{ RA} \times 3\text{ Dec}$ bands) for block-bootstrap inference.
+
+\subsection{Connected Planar Shape Prior Bank}
+Across $150$ concrete categories from Google \emph{Quick, Draw!}~\cite{ha2018sketchrnn}, we stream recognized multi-stroke sketches ($128\text{ KB}$/class), apply adaptive Ramer--\allowbreak Douglas--\allowbreak Peucker simplification~\cite{douglas1973rdp} with endpoint welding and non-crossing bridging to enforce $100\%$ connectivity and $100\%$ planarity ($0$ crossings) in $[5, 15]$ vertices, and select three medoids per class across complexity strata ($450$ unit-RMS templates; mean $10.17$ vertices, $9.72$ edges).
+
+\section{Problem Formulation and Benchmark Models}
+\label{sec:models}
+
+\subsection{Vertex-Constrained Multi-Hypothesis Discovery}
+Given sky patch $P = (\mathcal{V}_P, \mathbf{X}_P, \mathbf{m}_P)$ with $N = |\mathcal{V}_P|$ catalog stars, normalized tangent coordinates $\mathbf{X}_P = \{\mathbf{x}_i \in [-1, 1]^2\}_{i=1}^N$, and magnitudes $\mathbf{m}_P = \{V_i\}_{i=1}^N$, a model emits up to $K=5$ hypotheses $\{\hat{H}_k = (\hat{c}_k, \hat{E}_k)\}_{k=1}^K$ with distinct concept labels, $4 \le |\hat{E}_k| \le 12$ edges (matching human multi-edge constellation complexity), pairwise $\mathrm{Edge\text{-}IoU}(\hat{E}_k, \hat{E}_j) \le 0.35$, and strict \textbf{Vertex-Locking}:
+\begin{equation}
+  \hat{E}_k \subseteq \binom{\mathcal{V}_P}{2} = \big\{(u, v) : 1 \le u < v \le N\big\}.
+  \label{eq:vertex_lock}
+\end{equation}
+Across all contrastive VLM-scored pipelines (\texttt{M1s}, \texttt{M3a}, \texttt{M3b}, \texttt{M5}), rendered $224 \times 224$ white-on-black stick graphs $I(\hat{E})$ are scored against prompt-ensembled text embeddings over $\mathcal{C}_{150}$. To suppress unconditional stick-primitive attractors~\cite{chen2026pareidolia}, raw cosines $s(\hat{E}, c) = \cos(f_{\mathrm{img}}(I(\hat{E})), f_{\mathrm{txt}}(c))$ are centered against running background concept means $\mu_{\mathrm{bg}}(c)$ (with $\bar{\mu}_{\mathrm{bg}} = \frac{1}{|\mathcal{C}_{150}|}\sum_{c'} \mu_{\mathrm{bg}}(c')$ and $\lambda_{\mathrm{cal}} = 0.72$):
+\begin{equation}
+  \begin{aligned}
+    \tilde{s}(\hat{E}, c) &= s(\hat{E}, c) - \lambda_{\mathrm{cal}}\big(\mu_{\mathrm{bg}}(c) - \bar{\mu}_{\mathrm{bg}}\big), \\
+    \hat{c}_k &= \arg\max_{c \in \mathcal{C}_{150} \setminus \{\hat{c}_{<k}\}} \tilde{s}(\hat{E}_k, c),
+  \end{aligned}
+  \label{eq:vlm_cal}
+\end{equation}
+assigning each greedily accepted subgraph ($\mathrm{Edge\text{-}IoU}(\hat{E}_k, \hat{E}_{<k}) \le 0.35$) its highest-scoring unused concept on patch $P$.
+
+\subsection{Baseline Model Families (\texttt{M1}--\texttt{M4})}
+
+\paragraph{\texttt{M1} \& \texttt{M1s} --- Perceptual Gestalt \& Post-Hoc \texttt{Gestalt+SigLIP}\@.}
+Extending Kemp et al.~\cite{kemp2022perceptual}, \texttt{M1} weights Delaunay $\cup\; 8$-NN pairs by proximity, Gabriel-disk emptiness~\cite{gabriel1969new}, and brightness salience:
+\begin{equation}
+  w_{ij} = d_{ij} \gamma_{ij}^{\mathrm{Gab}} \exp\!\big(0.55(\bar{V}_{ij} - V_{25\%}) + 0.18|V_i - V_j|\big),
+  \label{eq:gestalt_weight}
+\end{equation}
+where $d_{ij} = \|\mathbf{x}_i - \mathbf{x}_j\|_2$ and $\gamma_{ij}^{\mathrm{Gab}} = 1$ on Gabriel edges ($1.45 + 0.25\,n_{ij}^{\mathrm{intr}}$ with $n_{ij}^{\mathrm{intr}}$ disk intruders otherwise), extracting connected MST quantile components ($4 \le |\hat{E}| \le 12$) with at most one low-weight Gabriel cycle closure. To separate structural grouping from semantic naming, \texttt{M1s} labels \texttt{M1}'s exact subgraphs post-hoc via Eq.~(\ref{eq:vlm_cal}) with \texttt{SigLIP-SO400M}.
+
+\paragraph{\texttt{M2} --- Classical Geometric Point-Set Registration.}
+\texttt{M2} aligns all $150$ \emph{Quick, Draw!} medoid categories onto bright patch stars via RANSAC two-star chords across both chiralities~\cite{fischler1981ransac}, two flux-weighted Coherent Point Drift EM updates~\cite{myronenko2010cpd}, injective Hungarian assignment, and $SO(2)$ Procrustes refitting ($|\hat{E}| \ge 4$, distinct labels).
+
+\paragraph{\texttt{M3} --- Combinatorial Graph Search + Contrastive VLMs\@.}
+Adapting sketch-VLM optimization~\cite{vinker2022clipasso} to discrete vertex-locked edges, \texttt{M3} runs $36$ UCB1 MCTS rollouts ($4 \le |\hat{E}| \le 12$) followed by $2$-generation Genetic Subgraph Search with $c^*(\hat{E}) =\allowbreak \arg\max_{c \in \mathcal{C}_{150}} \allowbreak \tilde{s}(\hat{E}, c)$ under:
+\begin{equation}
+  \begin{aligned}
+    J(\hat{E}) &= s\!\big(\hat{E}, c^*(\hat{E})\big) - 0.28 N_{\mathrm{cross}} \\
+    &\quad - 0.08 N_{<20^\circ} - 0.035 \Phi_{\mathrm{faint}}(\hat{E}),
+  \end{aligned}
+  \label{eq:m3_obj}
+\end{equation}
+where $\Phi_{\mathrm{faint}}(\hat{E}) = \frac{1}{|\hat{E}|}\sum_{(u,v)\in\hat{E}}[\max(0, \max(V_u,V_v)-V_{20\%}-1.8) + 0.35\max(0, |V_u-V_v|-1.5)]$, selecting up to $K=5$ hypotheses ($\mathrm{Edge\text{-}IoU} \le 0.35$) with distinct labels via Eq.~(\ref{eq:vlm_cal}) for \texttt{M3a} (\texttt{CLIP-ViT-L/14}~\cite{radford2021clip}) and \texttt{M3b} (\texttt{SigLIP-SO400M}~\cite{zhai2023siglip}).
+
+\paragraph{\texttt{M4} --- Multimodal LLMs (Open-Weight \& Frontier APIs).}
+Extending Set-of-Mark prompting~\cite{yang2023som}, \texttt{M4} renders $448 \times 448$ anonymized star charts ($384 \times 384$ single-frame for \texttt{SmolVLM-\allowbreak 2.2B}) with $1$-indexed cyan IDs ($1 \dots N$) and full $N$-star $(i, x_i, y_i, V_i)$ coordinate tables, prompting open-weight \texttt{M4a} (\texttt{Qwen2.5-\allowbreak VL-\allowbreak 3B-\allowbreak Instruct}~\cite{bai2025qwen25vl}, plus visual-only \texttt{M4a-Vis}) and \texttt{M4b} (\texttt{SmolVLM-\allowbreak 2.2B}~\cite{marafioti2025smolvlm}) alongside frontier APIs \texttt{M4c} (\texttt{Gemini-\allowbreak 2.5-\allowbreak Pro}, \texttt{gemini-\allowbreak 2.5-\allowbreak pro}~\cite{comanici2025gemini25}) and \texttt{M4d} (\texttt{GPT-4o}, \texttt{gpt-4o-\allowbreak 2024-\allowbreak 11-\allowbreak 20}~\cite{hurst2024gpt4o}) under an identical placeholder schema (\texttt{<object\_\allowbreak noun>}, \texttt{[[u\_1,\allowbreak\ v\_1],\allowbreak\ ...]}, deterministic greedy/\allowbreak temperature-$0$ decoding) to emit five $4\text{--}10$-edge JSON shapes. We audit \textbf{JSON/Schema Failure Rate} (patches emitting zero valid $\ge 4$-edge graphs) \emph{separately} from \textbf{Invalid-Edge Rate} (out-of-range IDs or self-loops divided by emitted raw edges).
+
+\subsection{Proposed Method: \textsc{AstroWeaver} (\texttt{M5})}
+\label{sec:astroweaver}
+
+\paragraph{Stage 1: Out-of-Cluster Cognate-Purged $E(2)$-EGNN Link Prior.}
+On Delaunay $\cup\; 10$-NN candidate edges, each star receives $E(2)$-invariant features $\mathbf{h}_i^{(0)} \in \mathbb{R}^6$ (log-flux, patch rank, flux share, local densities at radii $0.25/0.50$, $4$-NN brightness advantage) and each pair receives invariant attributes $\mathbf{a}_{ij} \in \mathbb{R}^9$ ($d_{ij}, d_{ij}^2$, Delaunay/Gabriel indicators, log Gabriel intruders, mean/diff/max magnitude, and Gestalt collinearity cosine~\cite{wertheimer1923laws}). Across $L=3$ equivariant layers ($d_h=48$)~\cite{satorras2021egnn}:
+\begin{align}
+  \mathbf{m}_{ij}^{(\ell)} &= \phi_e\!\left(\mathbf{h}_i^{(\ell)}, \mathbf{h}_j^{(\ell)}, \|\mathbf{x}_i^{(\ell)} - \mathbf{x}_j^{(\ell)}\|_2^2, \mathbf{a}_{ij}\right), \label{eq:egnn_msg} \\
+  \mathbf{x}_i^{(\ell+1)} &= \mathbf{x}_i^{(\ell)} + \frac{0.15}{|\mathcal{N}(i)|}\sum_{j \in \mathcal{N}(i)} (\mathbf{x}_i^{(\ell)} - \mathbf{x}_j^{(\ell)})\tanh\!\big(\phi_x(\mathbf{m}_{ij}^{(\ell)})\big), \label{eq:egnn_coord} \\
+  \mathbf{h}_i^{(\ell+1)} &= \mathrm{LN}\!\left(\mathbf{h}_i^{(\ell)} + \phi_h\!\Big(\mathbf{h}_i^{(\ell)}, \sum_{j \in \mathcal{N}(i)} \sigma(\phi_g(\mathbf{m}_{ij}^{(\ell)}))\mathbf{m}_{ij}^{(\ell)}\Big)\right). \label{eq:egnn_node}
+\end{align}
+Symmetrized readouts yield $O(2)$-invariant link priors $p_{ij}^{\mathrm{GNN}}$ (empirical invariance error $< 6.0 \times 10^{-7}$), trained for $18$ epochs (AdamW, $\mathrm{lr}=6\times 10^{-3}$, consensus weight $1 + 0.55\ln(1+v_{ij})$) under 4-fold spatial sky-cluster cross-validation AND \texttt{LOCFO} cognate purging so Stage 1 never trains on the evaluation patch, its sky cluster, or cognate lineages. We also evaluate a buffered \texttt{Spatial+LOCFO} split ($\pm 18.5^\circ$ declination separation between Northern and Southern training/test caps; polar $|\delta_0| \ge 36.5^\circ$ training for equatorial patches).
+
+\paragraph{Stage 2: Calibrated Diversity-Penalized Beam Search.}
+\textsc{Astro\-Weaver} grows a connected planar beam ($B=20$, $4 \le |\hat{E}| \le 12$, guided by $|\hat{E}|^{-1}\allowbreak \sum_{e\in\hat{E}}\ln p_e^{\mathrm{GNN}} \allowbreak - 0.85 N_{\mathrm{cross}} - 0.18 N_{<20^\circ}$), adds thresholded perceptual components ($p_{ij}^{\mathrm{GNN}} \in \{0.78,\allowbreak 0.70,\allowbreak 0.62,\allowbreak 0.54\}$) and $1$-step VLM-guided planar refinements, and ranks subgraphs via background-calibrated \texttt{SigLIP-\allowbreak SO400M} peak score $\tilde{s}_*(\hat{E}) =\allowbreak \max_{c \in \mathcal{C}_{150}} \tilde{s}(\hat{E}, c)$ from Eq.~(\ref{eq:vlm_cal}) (clamping $\phi_{\mathrm{VLM}}(\hat{E}) =\allowbreak \max(10^{-4},\allowbreak (1+\tilde{s}_*(\hat{E}))/2)$):
+\begin{equation}
+  \begin{aligned}
+    \mathcal{S}_{\mathrm{AW}}(\hat{E}) &= \left(\prod_{e \in \hat{E}} p_e^{\mathrm{GNN}}\right)^{\!\frac{\alpha}{|\hat{E}|}} \cdot \phi_{\mathrm{VLM}}(\hat{E})^{2.2(1-\alpha)} \\
+    &\quad \cdot \exp\!\big(-(0.55 N_{\mathrm{cross}} + 0.12 N_{<20^\circ})\big),
+  \end{aligned}
+  \label{eq:astroweaver_score}
+\end{equation}
+with $\alpha = 0.52$, greedily selecting $K=5$ shapes satisfying $\mathrm{Edge\text{-}\allowbreak IoU} \le 0.35$ and assigning distinct per-patch labels $\hat{c}_k$ via Eq.~(\ref{eq:vlm_cal}).
+
+\section{Empirical Results}
+\label{sec:experiments}
+
+We evaluate all methods across \textbf{all $169$ benchmark patches} ($2{,}756$ held-out ground-truth instances across all $17$ lineages), computing $10{,}000$-resample \textbf{sky-cluster block-bootstrapped} $95\%$ CIs across the $24$ celestial sectors and single-pass Holm--Bonferroni $p$-values. Semantic concept alignment uses \texttt{all-MiniLM-L6-v2} cosine similarity, and empty outputs receive worst-case disjoint normalized $\mathrm{GED} = 2.0$.
+
+\subsection{RQ1: Cross-Cultural Recovery and De-Confounded Ablations}
+\label{sec:rq1}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.63\textwidth]{figures/fig3_rq1_culture_and_ablations.pdf}
+  \caption{Full-benchmark cross-cultural recovery and single-factor component attribution across all $169$ patches ($2{,}756$ cultural instances, $24$ sky clusters, strict out-of-cluster \texttt{LOCFO}). (a) Patch-mean Edge-F1 ($95\%$ cluster-bootstrap CIs) and Recall@5. (b) De-confounded single-factor ablations isolating $E(2)$-EGNN ($-48.8\%$ Edge-F1), Gabriel/collinearity invariants ($-2.6\text{ pp}$ Edge-F1, $p_{\mathrm{Holm}}=0.0021$), \texttt{SigLIP} guidance ($-21.0\%$ semantic cosine), and the $\mathrm{Edge\text{-}IoU}$ gate ($-0.267$ diversity).}
+  \label{fig:rq1_ablations}
+\end{figure*}
+
+\begin{table*}[t]
+  \caption{RQ1 cross-cultural recovery and psychophysical quality across all $169$ patches ($2{,}756$ instances, out-of-cluster cognate-purged \texttt{LOCFO}). Best bolded, second-best underlined; $p_{\mathrm{Holm}}$ tests sky-cluster paired difference vs.\ \textsc{AstroWeaver}.}
+  \label{tab:rq1_main}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{0pt}
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrrr@{}}
+    \toprule
+    \textbf{Method / Ablation} & \textbf{Edge-F1 $\uparrow$} & \textbf{95\% CI} & \textbf{GED $\downarrow$} & \textbf{R@1 $\uparrow$} & \textbf{R@5 $\uparrow$} & \textbf{Sem.\ $\uparrow$} & \textbf{Planar $\uparrow$} & \textbf{Mag KL $\downarrow$} & \textbf{Div.\ $\uparrow$} & \textbf{J-Fail $\downarrow$} & \textbf{Inv.\ E $\downarrow$} \\
+    \midrule
+    \texttt{M1}: Perceptual Gestalt (MST/Gab.) & \textbf{0.316} & $[0.285, 0.347]$ & \textbf{1.060} & \underline{14.8\%} & \textbf{29.6\%} & 0.213 & \textbf{100.0\%} & 0.149 & 0.954 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \texttt{M1s}: Gestalt + \texttt{SigLIP} (Post-Hoc) & \textbf{0.316} & $[0.285, 0.347]$ & \textbf{1.060} & \underline{14.8\%} & \textbf{29.6\%} & \textbf{0.320} & \textbf{100.0\%} & 0.149 & 0.954 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \texttt{M2}: QuickDraw Registration (CPD) & 0.220 & $[0.196, 0.246]$ & 1.374 & 2.5\% & 10.6\% & 0.300 & \textbf{100.0\%} & \underline{0.052} & 0.913 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \texttt{M3a}: MCTS + Genetic (\texttt{CLIP-L/14}) & 0.193 & $[0.168, 0.219]$ & 1.415 & 3.9\% & 11.0\% & \underline{0.318} & \textbf{100.0\%} & 0.386 & 0.956 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \texttt{M3b}: MCTS + Genetic (\texttt{SigLIP}) & 0.189 & $[0.165, 0.215]$ & 1.418 & 2.9\% & 12.0\% & 0.316 & \textbf{100.0\%} & 0.398 & \underline{0.957} & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \texttt{M4a}: \texttt{Qwen2.5-VL-3B} (Vis.+Coord.) & 0.062 & $[0.042, 0.082]$ & 1.538 & 1.3\% & 1.7\% & 0.240 & 45.9\% & \textbf{0.034} & 0.598 & 40.2\% & 0.05\% \\
+    \texttt{M4a-Vis}: \texttt{Qwen2.5-VL-3B} (Vis.-Only) & 0.026 & $[0.014, 0.041]$ & 2.304 & 0.2\% & 0.9\% & 0.225 & 45.6\% & 0.828 & 0.607 & 25.4\% & 2.36\% \\
+    \texttt{M4b}: \texttt{SmolVLM-2.2B} (Vis.+Coord.) & 0.029 & $[0.020, 0.040]$ & 1.800 & 0.9\% & 0.9\% & 0.110 & 38.0\% & 0.125 & 0.107 & 62.7\% & 2.83\% \\
+    \texttt{M4c}: \texttt{Gemini-2.5-Pro} (API, Vis.+Coord.) & 0.201 & $[0.183, 0.219]$ & 1.449 & 3.3\% & 9.5\% & 0.308 & 95.0\% & 0.482 & \textbf{1.000} & \textbf{0.0\%} & 0.04\% \\
+    \texttt{M4d}: \texttt{GPT-4o} (API, Vis.+Coord.) & 0.140 & $[0.125, 0.156]$ & 1.441 & 1.3\% & 4.1\% & 0.316 & 63.3\% & 0.390 & \textbf{1.000} & \textbf{0.0\%} & 0.58\% \\
+    \midrule
+    \textbf{\texttt{M5}: \textsc{AstroWeaver} (\texttt{LOCFO}, Ours)} & \underline{0.295} & $[0.270, 0.322]$ & 1.169 & 9.5\% & \underline{27.4\%} & 0.309 & \textbf{100.0\%} & 0.053 & 0.784 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \textbf{\texttt{M5}: \textsc{AstroWeaver} (\texttt{Spatial+LOCFO})} & \underline{0.295} & $[0.270, 0.321]$ & 1.167 & 10.5\% & 26.8\% & 0.302 & \textbf{100.0\%} & 0.057 & 0.778 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \midrule
+    \emph{Ablation:} w/o $E(2)$-EGNN Link Prior & 0.151 & $[0.127, 0.176]$ & 1.397 & 3.3\% & 10.1\% & 0.308 & \textbf{100.0\%} & 0.045 & 0.752 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \emph{Ablation:} w/o \texttt{SigLIP} Guidance & 0.294 & $[0.269, 0.320]$ & \underline{1.158} & \textbf{15.1\%} & \underline{27.4\%} & 0.244 & \textbf{100.0\%} & 0.071 & 0.769 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \emph{Ablation:} w/o Gabriel \& Collinearity & 0.269 & $[0.238, 0.302]$ & 1.214 & 11.4\% & 23.8\% & 0.303 & \textbf{100.0\%} & 0.093 & 0.765 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \emph{Ablation:} w/o Planarity \& $<20^\circ$ Pen. & \underline{0.295} & $[0.269, 0.322]$ & 1.171 & 9.9\% & 26.2\% & 0.301 & 97.0\% & 0.057 & 0.786 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \emph{Ablation:} w/o $\mathrm{Edge\text{-}IoU} \le 0.35$ Gate & 0.267 & $[0.239, 0.295]$ & 1.255 & 9.5\% & 23.3\% & 0.282 & \textbf{100.0\%} & 0.060 & 0.518 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \emph{Ablation:} w/o $1$-Step VLM Refinement & 0.293 & $[0.266, 0.321]$ & 1.161 & 10.3\% & 27.1\% & 0.303 & \textbf{100.0\%} & 0.061 & 0.776 & \textbf{0.0\%} & \textbf{0.0\%} \\
+    \bottomrule
+  \end{tabular*}
+\end{table*}
+
+Table~\ref{tab:rq1_main} and Figure~\ref{fig:rq1_ablations} establish three RQ1 findings:
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\topsep}{2pt}
+  \item \textbf{Gestalt Partitioning vs.\ Contrastive Search vs.\ \textsc{AstroWeaver}:} On held-out human edge recovery, \textsc{AstroWeaver} ($0.295$ Edge-F1, $27.4\%$ Recall@5) and Gestalt trees (\texttt{M1}/\texttt{M1s}, $0.316$ Edge-F1, $29.6\%$ Recall@5) are statistically tied ($p_{\mathrm{raw}} = 0.206$, $p_{\mathrm{Holm}} = 1.000$), while \textsc{AstroWeaver} achieves $2.8\times$ better human brightness alignment ($\mathrm{Mag\ KL} = 0.053$ vs.\ $0.149$) and strongly outperforms \texttt{M2} ($0.220$ Edge-F1, $+7.6\text{ pp}$, $p_{\mathrm{Holm}} = 0.0017$), \texttt{M3a} ($0.193$, $p_{\mathrm{Holm}} = 0.0017$), and \texttt{M3b} ($0.189$, $+10.6\text{ pp}$, $2.3\times$ Recall@5, $p_{\mathrm{Holm}} = 0.0017$). Across lineages, \textsc{AstroWeaver} reaches highest recovery on Polynesian ($0.474$), Maritime Nusantara ($0.471$), and Northern European ($0.465$) star lines, and lowest on Indigenous Australian ($0.193$, dark-cloud adjacency) and Sinosphere ($0.205$, fine \emph{Xiu}). Although post-hoc \texttt{M1s} matches semantic cosine on historical partitions ($0.320$ vs.\ $0.309$), Section~\ref{sec:rq2} shows that unguided Gestalt trees lag behind \textsc{AstroWeaver} by $-7.4\text{ pp}$ in blind novel pareidolia recognition ($p=0.0001$).
+  \item \textbf{Open-Weight vs.\ Frontier Multimodal LLMs (\texttt{M4}):} Auditing across scales separates syntactic fragility from perceptual-topological deficits. In $2.2\text{B--}3\text{B}$ open-weight models, supplying coordinates keeps \texttt{Qwen2.5-VL-3B} (\texttt{M4a}) within catalog bounds ($0.05\%$ invalid edges, $1/2{,}154$; $\mathrm{KL}=0.034$) but triggers $40.2\%$ JSON failure and $54.1\%$ crossings ($0.062$ Edge-F1); omitting coordinates (\texttt{M4a-Vis}) cuts JSON failure to $25.4\%$ yet raises vertex hallucination $47\times$ to $2.36\%$ ($64/2{,}713$; $0.026$ Edge-F1), while \texttt{SmolVLM-2.2B} (\texttt{M4b}) fails JSON on $62.7\%$ of patches. Frontier APIs eliminate JSON failure ($0.0\%$) and lower invalid edges ($0.04\%$ [$2/5{,}438$] for \texttt{Gemini-2.5-Pro}; $0.58\%$ [$25/4{,}284$] for \texttt{GPT-4o}), raising Edge-F1 to $0.201$ and $0.140$. Yet \texttt{GPT-4o} crosses edges on $36.7\%$ of shapes ($63.3\%$ planarity), and both APIs partition patches into disjoint vertex sets ($\mathrm{Div.}=1.000$) over faint background stars ($7.4\times\text{--}9.1\times$ worse brightness KL, $0.390\text{--}0.482$ vs.\ $0.053$), trailing \textsc{AstroWeaver} by $-9.5$ to $-15.5\text{ pp}$ Edge-F1 ($2.9\times\text{--}6.7\times$ lower Recall@5, $p_{\mathrm{Holm}}=0.0017$).
+  \item \textbf{Buffered Cross-Hemisphere Transfer and Single-Factor Ablations:} Buffered \texttt{Spatial+\allowbreak LOCFO} ($0/119$ North/\allowbreak South cap patches and $16/50$ equatorial-polar patches sharing stars; $153/169$ star-disjoint overall) retains $99.9\%$ of \textsc{Astro\-Weaver}'s Edge-F1 ($0.2952$ vs.\ $0.2954$, $p_{\mathrm{Holm}}=1.000$), confirming zero star-field memorization. Holding all other modules active, ablating $E(2)$-EGNN drops Edge-F1 by $-48.8\%$ ($0.151$, $p_{\mathrm{Holm}}=0.0017$); removing Gabriel-disk and collinearity invariants drops Edge-F1 to $0.269$ ($p_{\mathrm{Holm}}=0.0021$); removing the $\mathrm{Edge\text{-}\allowbreak IoU} \le 0.35$ gate collapses diversity ($0.784 \to 0.518$) and drops Edge-F1 to $0.267$ ($p_{\mathrm{Holm}}=0.0017$); removing planarity/\allowbreak $<20^\circ$ penalties introduces $3.0\%$ crossing graphs; and ablating \texttt{SigLIP} reduces semantic cosine from $0.309$ to $0.244$ while raising unlabelled Recall@1 ($15.1\%$).
+\end{enumerate}
+
+\subsection{RQ2: Novel Pareidolia, 3-Judge Blind Audit, and Human Study}
+\label{sec:rq2}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.63\textwidth]{figures/fig4_rq2_blind_cross_judges.pdf}
+  \caption{Non-circular RQ2 blind evaluation across all $169$ patches using three strictly held-out vision architectures (\texttt{MetaCLIP-B/16}, \texttt{EVA02-CLIP-B/16}, and convolutional \texttt{ConvNeXt-Base-w}). (a) Zero-shot Top-5 target recognition ($150$ classes), where out-of-cluster \textsc{AstroWeaver} leads on every judge. (b) Unsupervised cross-architecture agreement.}
+  \label{fig:rq2_judges}
+\end{figure*}
+
+Filtering predictions across all $169$ patches to strictly out-of-cluster, non-overlapping shapes ($4 \le |\hat{E}| \le 12$, $\max_{H \in \mathcal{H}_P} \allowbreak \mathrm{Edge\text{-}\allowbreak IoU}(\hat{E}, H) \le 0.35$ against all human traditions on patch $P$) yields $481$ novel \textsc{Astro\-Weaver} discoveries ($2.85$/patch), $751$ \texttt{M3b} shapes, $765$ \texttt{M2} shapes, $653$ post-hoc \texttt{M1s} shapes, and $498$ \texttt{Gemini-2.5-Pro} plus $445$ \texttt{GPT-4o} lexically verified concrete shapes. We audit them blindly alongside $709$ verified-concrete human cultural instances (matched strictly via exact vocabulary or audited Classical/\allowbreak ethnographic lexical synonyms, preventing mythological proper-name distortion), $1{,}515$ total human instances, and $296$ edge-matched random planar star graphs across all three held-out judges (Table~\ref{tab:rq2_blind}, Figure~\ref{fig:rq2_judges}).
+
+\begin{table}[t]
+  \caption{Non-circular RQ2 blind recognition across all three held-out vision judges ($150$ classes; chance Top-1 $=0.7\%$, Top-5 $=3.3\%$; \textbf{Unq.} $=$ distinct predicted concepts $/150$).}
+  \label{tab:rq2_blind}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{0pt}
+  \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+    \toprule
+    \textbf{Population} & \textbf{$N$} & \textbf{Unq.} & \textbf{3-J} & \textbf{3-J} & \textbf{Meta} & \textbf{EVA} & \textbf{Conv} \\
+     & & \textbf{/150} & \textbf{T1 $\uparrow$} & \textbf{T5 $\uparrow$} & \textbf{T5 $\uparrow$} & \textbf{T5 $\uparrow$} & \textbf{T5 $\uparrow$} \\
+    \midrule
+    Random Planar & 296 & 128 & 1.8\% & 5.2\% & 4.4\% & 5.4\% & 5.7\% \\
+    Human (All) & 1,515 & 117 & 1.6\% & 6.5\% & 7.2\% & 5.1\% & 7.0\% \\
+    Human (Concrete) & 709 & 59 & 2.8\% & 9.1\% & 11.7\% & 6.4\% & 9.2\% \\
+    \texttt{M2}: CPD Novel & 765 & \textbf{95} & 5.6\% & 9.2\% & 9.2\% & 8.4\% & 9.9\% \\
+    \texttt{M4d}: \texttt{GPT-4o} (API) & 445 & 7 & 1.7\% & 11.4\% & 13.3\% & 7.9\% & 13.0\% \\
+    \texttt{M4c}: \texttt{Gemini-2.5-Pro} & 498 & 20 & 7.6\% & 16.1\% & 14.5\% & 15.1\% & 18.9\% \\
+    \texttt{M1s}: Gestalt+\texttt{SigLIP} & 653 & 65 & 10.5\% & 25.5\% & 29.1\% & 19.8\% & 27.7\% \\
+    \texttt{M3b}: \texttt{SigLIP}-Only & 751 & \underline{84} & \underline{12.3\%} & \underline{28.8\%} & \underline{35.8\%} & \underline{21.6\%} & \underline{29.0\%} \\
+    \midrule
+    \textbf{\textsc{AstroWeaver} (Ours)} & 481 & 71 & \textbf{16.7\%} & \textbf{32.9\%} & \textbf{37.4\%} & \textbf{26.2\%} & \textbf{35.1\%} \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+Table~\ref{tab:rq2_blind} demonstrates three results. First, background-calibrated distinct-label beam search eliminates single-concept collapse, spanning $71/150$ unique concepts ($4.93\text{ bits}$ Shannon entropy) whereas uncalibrated frontier APIs repeat narrow priors (\texttt{GPT-\allowbreak 4o} places $91.2\%$ of shapes in \emph{fish}, \emph{sailboat}, and \emph{tent} across $7/150$ classes; \texttt{Gemini-\allowbreak 2.5-\allowbreak Pro} spans $20/150$), and \textsc{Astro\-Weaver} leads Top-1 ($16.7\%$) and Top-5 ($32.9\%$, $95\%$ CI $[29.9\%,\allowbreak\ 36.0\%]$) on \textbf{every held-out judge} (\texttt{Meta\allowbreak CLIP} $37.4\%$, \texttt{EVA02-\allowbreak CLIP} $26.2\%$, \texttt{Conv\allowbreak NeXt} $35.1\%$). Second, \textsc{Astro\-Weaver} outperforms \texttt{M3b} ($28.8\%$ Top-5, $p=0.0049$), post-hoc \texttt{M1s} ($25.5\%$, $p=0.0001$), and both frontier APIs (\texttt{Gemini-\allowbreak 2.5-\allowbreak Pro} $16.1\%$, \texttt{GPT-\allowbreak 4o} $11.4\%$, $p=0.0001$), confirming that joint neuro-symbolic search synthesizes more iconic cross-architecture figures than generative MLLMs or post-hoc Gestalt labeling. Third, \textsc{Astro\-Weaver} exceeds verified-concrete historical constellations ($9.1\%$) by $3.6\times$ and random planar graphs ($5.2\%$) by $6.4\times$: historical traditions often encode symbolic or calendrical mnemonics rather than literal silhouettes, whereas \textsc{Astro\-Weaver} optimizes visual-geometric iconicity over unused bright stars. While \texttt{GPT-\allowbreak 4o} ($62.5\%$) and Random Planar graphs ($54.4\%$) trigger high unsupervised agreement onto generic zigzags ($1.7\%\text{--}\allowbreak 1.8\%$ Top-1; Figure~\ref{fig:rq2_judges}b), \textsc{Astro\-Weaver} pairs $47.4\%$ cross-judge consensus with $16.7\%$ target-locked Top-1 accuracy.
+
+\paragraph{Blinded Human Forced-Choice Validation ($N=22$).}
+To test whether human perception aligns with held-out vision judges, $N=22$ blinded raters evaluated all $60$ paired trials ($1{,}320$ judgments, $0$ missing; $25$ AI concepts, $\mathrm{Edge\text{-}IoU} \le 0.35$), comparing novel \textsc{Astro\-Weaver} figures against verified-concrete cultural constellations rendered identically on the same star field with randomized left/\allowbreak right order. Raters chose \textsc{Astro\-Weaver} on $776$ trials ($58.8\%$), cultural figures on $203$ ($15.4\%$), and ties on $341$ ($25.8\%$), yielding \textbf{$79.3\%$ decisive preference} ($95\%$ two-way rater$\times$item CI $[71.6\%, 86.2\%]$) and \textbf{$71.7\%$ tie-split preference} ($95\%$ rater CI $[68.8\%, 74.6\%]$; two-way CI $[65.3\%, 77.8\%]$). Every participant favored \textsc{Astro\-Weaver} ($22/22 > 50\%$, range $54.2\%\text{--}82.5\%$, exact sign test $p = 4.77 \times 10^{-7}$), winning majority preference on $51/60$ items ($85.0\%$, item Wilcoxon $p = 1.92 \times 10^{-8}$); the $9/60$ human-favored items paired distinctive hooked asterisms (Chinese \emph{Celestial Hook}, Aztec \emph{Scorpion}, Al-Sufi \emph{Taurus}, Anutan \emph{Tongs}) against multi-limbed AI nouns (\emph{dog}, \emph{bear}, \emph{train}) hard to resolve in $4\text{--}12$ sparse star segments.
+
+\subsection{RQ3: Precession and $SO(2)$ Proper-Motion Drift}
+\label{sec:rq3}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.63\textwidth]{figures/fig5_rq3_spatiotemporal_drift.pdf}
+  \caption{Spatio-temporal celestial drift across millennia and deep time (RQ3). (a) IAU axial precession across $24$ fixed calendar ecliptic and zenith windows ($1026$, $2026$, $3026\text{ CE}$). (b) Full-corpus $SO(2)$ topological fidelity curves $F(t)$ across $\pm 50{,}000$ years comparing all $601$ deduplicated human asterisms ($4 \le |E| \le 12$), $471$ novel \textsc{AstroWeaver} discoveries, and landmarks. (c) Three-epoch 3D kinematic shear of the \emph{Big Dipper} ($\alpha$ and $\eta\text{ UMa}$).}
+  \label{fig:rq3_drift}
+\end{figure*}
+
+\paragraph{Millennial Precession Across Fixed Calendar Windows.}
+Transforming stars via \texttt{astropy} \texttt{PrecessedGeocentric} in Terrestrial Time (\texttt{scale="tt"})~\cite{capitaine2003precession,astropy2022} across $24$ seasonal-midnight windows ($12$ ecliptic, $12$ zenith at $+35^\circ\text{N}, +20^\circ\text{N}, -35^\circ\text{S}$, $25^\circ \times 25^\circ$ FOV) in $1026$, $2026$, and $3026\text{ CE}$, pure IAU precession displaces stars by up to $13.94^\circ/\text{kyr}$ ($14.16^\circ/\text{kyr}$ including proper motion). This replaces $74.2\%$ of visible stars per millennium ($97.7\%$ over $2\text{ kyr}$), shifting \textsc{AstroWeaver}'s Top-1 concept in $91.7\%$ of windows and retaining only $11.6\%$ of Top-1 physical Hipparcos edges between $2026$ and $3026\text{ CE}$ (Figure~\ref{fig:rq3_drift}a).
+
+\begin{table}[t]
+  \caption{Deep-time 3D kinematic stability ($98.75\%$ spectroscopic RVs) and $SO(2)$ Topological Half-Life ($\tau_{1/2}$, population medians in bottom rows) across $\pm 50\text{ kyr}$.}
+  \label{tab:rq3_halflife}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{0pt}
+  \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+    \toprule
+    \textbf{Asterism / Population} & \textbf{$\langle\mu\rangle$} & \textbf{$\tau_{1/2} \uparrow$} & \textbf{$F(+50\text{k})$} & \textbf{Planar} \\
+     & \textbf{(mas/yr)} & \textbf{(kyr)} & \textbf{$\uparrow$} & \textbf{$+50\text{k}$} \\
+    \midrule
+    Warepil (Boorong Eagle) & 290.6 & 5.6 & 0.002 & Yes \\
+    Coathanger (Brocchi's) & 37.2 & 7.4 & 0.005 & No \\
+    Cassiopeia (IAU) & 195.0 & 22.7 & 0.088 & Yes \\
+    Sickle of Leo (Amateur) & 146.9 & 24.5 & 0.194 & Yes \\
+    Egyptian Crocodile & 138.6 & 34.9 & 0.423 & Yes \\
+    The Teapot (Sagittarius) & 117.2 & 39.7 & 0.105 & No \\
+    Scorpius (IAU) & 91.9 & 49.2 & 0.492 & Yes \\
+    Manaiakalani (Fishhook) & 86.7 & 50.5 & 0.506 & Yes \\
+    Orion (IAU Hunter) & 54.0 & 63.4 & 0.721 & Yes \\
+    Big Dipper (UMa Stream) & 114.0 & 67.8 & 0.631 & Yes \\
+    Summer Triangle & 337.6 & 101.4 & 0.555 & Yes \\
+    \midrule
+    \textbf{Human Full ($N=601$)} & --- & \textbf{40.11} & \underline{0.414} & 80.4\% \\
+    \textbf{Human $|E|$-Matched} & --- & 37.51 & 0.395 & \underline{88.0\%} \\
+    \textbf{\textsc{AstroWeaver} ($N=471$)} & --- & \underline{39.59} & \textbf{0.421} & \textbf{92.4\%} \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\paragraph{Deep-Time 3D Space Motion and $SO(2)$ Topological Half-Life.}
+Propagating 3D Cartesian velocities $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}\Delta t$ across $t \in [-50\text{ kyr}, +50\text{ kyr}]$ ($100\%$ measured RVs on $10/11$ landmarks; Table~\ref{tab:rq3_halflife}, Figure~\ref{fig:rq3_drift}b--c), we measure proper rigid $SO(2)$ Procrustes fidelity ($\det\mathbf{R}=+1$, penalizing chirality inversions) $F(t) = \exp(-(d_{\mathrm{RMS}}(t)/0.28)^{1.5})\exp(-0.70\,\Delta N_{\mathrm{cross}}(t))$. Evaluating \textbf{all $601$ physically unique human asterisms} with $4 \le |E| \le 12$ across $34$ collections yields median half-life $\tilde{\tau}_{1/2} = 40.11\text{ kyr}$ ($\mathrm{IQR}=[23.28, 74.29]\text{ kyr}$) and $80.4\%$ true planarity at $+50\text{ kyr}$ (down from $96.5\%$ at J2000). Astrophysical scales govern individual landmarks: nearby fast-moving Boorong \emph{Warepil} ($\tau_{1/2}=5.6\text{ kyr}$, remaining planar as a $4$-edge star tree despite heavy $SO(2)$ distortion) and compact \emph{Coathanger} ($7.4\text{ kyr}$) shear rapidly; \emph{Scorpius} ($49.2\text{ kyr}$) and \emph{Manaiakalani} ($50.5\text{ kyr}$) co-move in Scorpius-Centaurus; \emph{Orion} supergiants survive $63.4\text{ kyr}$; Ursa Major stream members preserve the \emph{Big Dipper} for $67.8\text{ kyr}$ (Figure~\ref{fig:rq3_drift}c); and radial-velocity secular approach of Altair ($v_r=-26.6\text{ km/s}$) and Vega ($v_r=-20.6\text{ km/s}$) creates strong forward/backward asymmetry in the \emph{Summer Triangle} ($54.1\text{ kyr}$ forward vs.\ $148.7\text{ kyr}$ backward; symmetric $\tau_{1/2}=101.4\text{ kyr}$). De-confounded to identical $4 \le |E| \le 12$ bounds, novel \textsc{AstroWeaver} shapes ($N=471$) match full-corpus human longevity ($39.59\text{ kyr}$), outlast $|E|$-stratified human asterisms ($37.51\text{ kyr}$), and achieve higher $+50\text{ kyr}$ planarity survival ($92.4\%$ vs.\ $88.0\%$ $|E|$-matched and $80.4\%$ full human) due to Gabriel-disk and $<20^\circ$ acute-angle regularization.
+
+\section{Limitations and Ethical Considerations}
+\label{sec:ethics}
+
+\paragraph{Technical Scope Boundaries and Broader KDD Applicability.}
+\textsc{AstroPareidolia-Bench} models constellations as 2D tangent-plane stick graphs over point sources, leaving three extensions and clear cross-domain transfers: (1) Southern Hemisphere \emph{dark-cloud constellations} (e.g., raster-only \texttt{kamilaroi}, Boorong, and Andean dust-lane figures along the Coalsack Nebula) require diffuse Milky Way extinction segmentation rather than point vertices~\cite{zotti2021stellarium,kemp2022comparing}; (2) while \texttt{M4} evaluates both $2.2\text{B--}3\text{B}$ open-weight VLMs and frontier APIs (\texttt{Gemini-2.5-Pro}, \texttt{GPT-4o}) under single-pass prompting, multi-turn visual self-critique loops remain an open extension; and (3) linear 3D space motion ($\mathbf{r}_0 + \mathbf{v}\Delta t$) is accurate to $<0.1\%$ over $\pm 50\text{ kyr}$ without Galactic potential integration. Methodologically, \textsc{AstroWeaver} transfers directly to 3D pharmacophore motif extraction, LiDAR landmark graph construction, and geospatial infrastructure mining.
+
+\paragraph{Respectful Stewardship and Component-Level Licensing.}
+For Indigenous communities, star knowledge encodes living ecological law, navigation, kinship, and ceremonial narratives rather than geometric puzzles. We enforce three safeguards: (1) ingesting only open-access traditions in \texttt{stellarium-\allowbreak skycultures}~\cite{zotti2021stellarium} while preserving per-culture authorship, native names, and exact upstream licenses (\texttt{CC-BY-SA-4.0}/\texttt{2.0}, \texttt{GPL-2.0-or-later}, \texttt{CC-BY-ND-4.0}, \texttt{CC-BY-NC-4.0}, \texttt{Public Domain} bound per collection in Croissant 1.0 JSON-LD alongside \texttt{MIT} code and \texttt{CC-BY-4.0} catalog/\allowbreak patch/\allowbreak prior/\allowbreak survey files); (2) never scraping restricted ceremonial lore excluded upstream; and (3) framing \textsc{AstroWeaver} strictly as a computational pareidolia probe, never a substitute for cultural heritage. Our $N=22$ blinded human study collected zero PII, timestamps, or login IDs over benign star-chart pairs (\texttt{human\_\allowbreak survey\_\allowbreak responses\_\allowbreak n22.csv}).
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+\textsc{AstroPareidolia-Bench} unites $9{,}168$ 3D kinematic stars ($98.75\%$ RVs) with $1{,}618$ multi-cultural asterisms across $17$ cognate-clean lineages, $169$ target-agnostic sky patches, and $450$ planar \emph{Quick, Draw!} medoids to benchmark vertex-constrained multi-hypothesis shape discovery across cultures and deep time (\url{https://github.com/tejovardhan-makineni/astropareidolia-bench}). Pairing out-of-cluster $E(2)$-equivariant perceptual priors with calibrated contrastive beam search reconciles human grouping fidelity ($0.295$ Edge-F1, $0.053$ brightness KL, $100\%$ planarity) with diverse novel pareidolia ($71/150$ concepts, $32.9\%$ blind 3-judge Top-5 recognition, $79.3\%$ decisive human preference across $N=22$ raters) and $92.4\%$ $+50\text{ kyr}$ $SO(2)$ planarity survival.
+
+\paragraph{Generative AI Usage Disclosure.}
+Per ACM and SIGKDD 2027 policy, LLM tools assisted modular Python scripting, test scaffolding, figure layout tuning, and LaTeX copy-editing. All VizieR and ESA Gaia DR3 queries, Stellarium parsings, PyTorch trainings, evaluations, human survey scoring, sky-cluster bootstraps, and citations were executed against primary sources and verified by the human authors, who bear full responsibility for this work.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}

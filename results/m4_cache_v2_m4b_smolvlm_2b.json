@@ -1,0 +1,5702 @@
+{
+  "patch_20deg_pleiades_hyades_taurus": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_orion_belt_hunter": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"bird\", \"edges\": [[2, 68]]},\n    {\"label\": \"fish\", \"edges\": [[3, 68]]},\n    {\"label\": \"fish\", \"edges\": [[4, 68]]}\n]"
+  },
+  "patch_20deg_cassiopeia_w": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "ship",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"ship\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_20deg_scorpius_tail": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_corona_borealis_bootes": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_delphinus_sagitta_aquila": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 3,
+      "invalid_edge_rate": 0.375,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 69]]},\n    {\"label\": \"shark\", \"edges\": [[1, 70]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 71]]}\n]"
+  },
+  "patch_20deg_leo_head_sickle": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_corvus_crater": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seabird",
+        "edges": [
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "ship",
+        "edges": [
+          [
+            0,
+            17
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            3,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 6], [2, 7], [3, 8], [4, 9]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 10], [2, 11], [3, 12], [4, 13]]},\n    {\"label\": \"seabird\", \"edges\": [[1, 14], [2, 15], [3, 16], [4, 17]]},\n    {\"label\": \"ship\", \"edges\": [[1, 18], [2, 19], [3, 20], [4, 21]]}\n]"
+  },
+  "patch_20deg_sagittarius_teapot": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 14,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 3
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 68]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_20deg_cygnus_northern_cross": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_southern_cross_pointers": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_037": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6]]},\n    {\"label\": \"bird\", \"edges\": [[2, 7]]},\n    {\"label\": \"bird\", \"edges\": [[3, 8]]},\n    {\"label\": \"bird\", \"edges\": [[4, 9]]}\n]"
+  },
+  "patch_20deg_fib20_058": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_20deg_fib20_045": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_032": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_138": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"bird\", \"edges\": [[2, 68]]},\n    {\"label\": \"fish\", \"edges\": [[3, 68]]},\n    {\"label\": \"fish\", \"edges\": [[4, 68]]}\n]"
+  },
+  "patch_20deg_fib20_125": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_117": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 3,
+      "invalid_edge_rate": 0.375,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 69]]},\n    {\"label\": \"seagull\", \"edges\": [[2, 70]]},\n    {\"label\": \"seagull\", \"edges\": [[3, 71]]}\n]"
+  },
+  "patch_20deg_fib20_066": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"bird\", \"edges\": [[2, 68]]},\n    {\"label\": \"fish\", \"edges\": [[3, 68]]},\n    {\"label\": \"fish\", \"edges\": [[4, 68]]}\n]"
+  },
+  "patch_20deg_fib20_052": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_133": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 3,
+      "invalid_edge_rate": 0.375,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 69]]},\n    {\"label\": \"seagull\", \"edges\": [[2, 70]]},\n    {\"label\": \"seagull\", \"edges\": [[3, 71]]}\n]"
+  },
+  "patch_20deg_fib20_050": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_107": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_071": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "shark",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"shark\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_20deg_fib20_102": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "ship",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"ship\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_20deg_fib20_038": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_065": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"bird\", \"edges\": [[2, 68]]},\n    {\"label\": \"fish\", \"edges\": [[3, 68]]},\n    {\"label\": \"fish\", \"edges\": [[4, 68]]}\n]"
+  },
+  "patch_20deg_fib20_106": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_108": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 3,
+      "invalid_edge_rate": 0.375,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 69]]},\n    {\"label\": \"seagull\", \"edges\": [[2, 70]]},\n    {\"label\": \"seagull\", \"edges\": [[3, 71]]}\n]"
+  },
+  "patch_20deg_fib20_040": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_042": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_100": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6]]},\n    {\"label\": \"bird\", \"edges\": [[1, 7]]},\n    {\"label\": \"bird\", \"edges\": [[1, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9]]}\n]"
+  },
+  "patch_20deg_fib20_002": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_024": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 3,
+      "invalid_edge_rate": 0.375,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 69]]},\n    {\"label\": \"shark\", \"edges\": [[1, 70]]},\n    {\"label\": \"seabass\", \"edges\": [[1, 71]]}\n]"
+  },
+  "patch_20deg_fib20_068": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_136": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "shark",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"shark\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_20deg_fib20_015": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            17
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            3,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [ [1, 2], [2, 3], [3, 4], [4, 5] ]},\n    {\"label\": \"fish\", \"edges\": [ [1, 6], [2, 7], [3, 8], [4, 9] ]},\n    {\"label\": \"seagull\", \"edges\": [ [1, 10], [2, 11], [3, 12], [4, 13] ]},\n    {\"label\": \"seagull\", \"edges\": [ [1, 14], [2, 15], [3, 16], [4, 17] ]},\n    {\"label\": \"seagull\", \"edges\": [ [1, 18], [2, 19], [3, 20], [4, 21] ]}\n]"
+  },
+  "patch_20deg_fib20_059": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_063": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_081": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 6], [6, 7], [7, 8], [8, 9]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 10], [10, 11], [11, 12], [12, 13]]},\n    {\"label\": \"seagull\", \"edges\": [[13, 14], [14, 15], [15, 16], [16, 17]]},\n    {\"label\": \"seagull\", \"edges\": [[17, 18], [18, 19], [19, 20], [20, 21]]}\n]"
+  },
+  "patch_20deg_fib20_009": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_069": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8], [8, 9]]},\n    {\"label\": \"bird\", \"edges\": [[1, 10], [10, 11], [11, 12], [12, 13]]},\n    {\"label\": \"bird\", \"edges\": [[1, 14], [14, 15], [15, 16], [16, 17]]},\n    {\"label\": \"bird\", \"edges\": [[1, 18], [18, 19], [19, 20], [20, 21]]}\n]"
+  },
+  "patch_20deg_fib20_095": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [1, 2, 3, 4]},\n    {\"label\": \"bird\", \"edges\": [5, 6, 7, 8]},\n    {\"label\": \"bird\", \"edges\": [9, 10, 11, 12]},\n    {\"label\": \"bird\", \"edges\": [13, 14, 15, 16]},\n    {\"label\": \"bird\", \"edges\": [17, 18, 19, 20]},\n    {\"label\": \"bird\", \"edges\": [21, 22, 23, 24]},\n    {\"label\": \"bird\", \"edges\": [25, 26, 27, 28]},\n    {\"label\": \"bird\", \"edges\": [29, 30, 31, 32]},\n    {\"label\": \"bird\", \"edges\": [33, 34, 35, 36]},\n    {\"label\": \"bird\", \"edges\": [37, 38, 39, 40"
+  },
+  "patch_20deg_fib20_064": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_029": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_153": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 3,
+      "invalid_edge_rate": 0.375,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 69]]},\n    {\"label\": \"shark\", \"edges\": [[1, 70]]},\n    {\"label\": \"seabass\", \"edges\": [[1, 71]]}\n]"
+  },
+  "patch_20deg_fib20_005": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_044": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [1, 2, 3, 4]},\n    {\"label\": \"bird\", \"edges\": [5, 6, 7, 8]},\n    {\"label\": \"bird\", \"edges\": [9, 10, 11, 12]},\n    {\"label\": \"bird\", \"edges\": [13, 14, 15, 16]},\n    {\"label\": \"bird\", \"edges\": [17, 18, 19, 20]},\n    {\"label\": \"bird\", \"edges\": [21, 22, 23, 24]},\n    {\"label\": \"bird\", \"edges\": [25, 26, 27, 28]},\n    {\"label\": \"bird\", \"edges\": [29, 30, 31, 32]},\n    {\"label\": \"bird\", \"edges\": [33, 34, 35, 36]},\n    {\"label\": \"bird\", \"edges\": [37, 38, 39, 40"
+  },
+  "patch_20deg_fib20_062": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8], [8, 9]]},\n    {\"label\": \"bird\", \"edges\": [[1, 10], [10, 11], [11, 12], [12, 13]]},\n    {\"label\": \"bird\", \"edges\": [[1, 14], [14, 15], [15, 16], [16, 17]]},\n    {\"label\": \"bird\", \"edges\": [[1, 18], [18, 19], [19, 20], [20, 21]]}\n]"
+  },
+  "patch_20deg_fib20_073": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_130": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "shark",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"shark\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_20deg_fib20_135": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_151": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_013": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            14
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            4,
+            19
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "ship",
+        "edges": [
+          [
+            0,
+            21
+          ],
+          [
+            1,
+            22
+          ],
+          [
+            2,
+            23
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            4,
+            25
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 24,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 6], [2, 7], [3, 8], [4, 9], [5, 10]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 11], [2, 12], [3, 13], [4, 14], [5, 15]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 16], [2, 17], [3, 18], [4, 19], [5, 20]]},\n    {\"label\": \"ship\", \"edges\": [[1, 22], [2, 23], [3, 24], [4, 25], [5, 26]]}\n]"
+  },
+  "patch_20deg_fib20_021": {
+    "predictions": [
+      {
+        "label": "1",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "2",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "3",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "4",
+        "edges": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            17
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "5",
+        "edges": [
+          [
+            0,
+            19
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            3,
+            22
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"1\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"2\", \"edges\": [[1, 6], [2, 7], [3, 8], [4, 9]]},\n    {\"label\": \"3\", \"edges\": [[1, 10], [2, 11], [3, 12], [4, 13]]},\n    {\"label\": \"4\", \"edges\": [[1, 15], [2, 16], [3, 17], [4, 18]]},\n    {\"label\": \"5\", \"edges\": [[1, 20], [2, 21], [3, 22], [4, 23]]}\n]"
+  },
+  "patch_20deg_fib20_131": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_026": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6]]},\n    {\"label\": \"bird\", \"edges\": [[1, 7]]},\n    {\"label\": \"bird\", \"edges\": [[1, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9]]}\n]"
+  },
+  "patch_20deg_fib20_028": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_043": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_053": {
+    "predictions": [
+      {
+        "label": "1",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "2",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "3",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "4",
+        "edges": [
+          [
+            0,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "5",
+        "edges": [
+          [
+            0,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"1\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"2\", \"edges\": [[1, 6], [6, 7], [7, 8], [8, 9]]},\n    {\"label\": \"3\", \"edges\": [[1, 10], [10, 11], [11, 12], [12, 13]]},\n    {\"label\": \"4\", \"edges\": [[1, 14], [14, 15], [15, 16], [16, 17]]},\n    {\"label\": \"5\", \"edges\": [[1, 18], [18, 19], [19, 20], [20, 21]]}\n]"
+  },
+  "patch_20deg_fib20_099": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_154": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 10,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"1\", \"edges\": [[1, 2], [2, 3]]},\n    {\"label\": \"2\", \"edges\": [[2, 3], [3, 4]]},\n    {\"label\": \"3\", \"edges\": [[3, 4], [4, 5]]},\n    {\"label\": \"4\", \"edges\": [[4, 5], [5, 6]]},\n    {\"label\": \"5\", \"edges\": [[5, 6], [6, 7]]}\n]"
+  },
+  "patch_20deg_fib20_023": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6]]},\n    {\"label\": \"bird\", \"edges\": [[1, 7]]},\n    {\"label\": \"bird\", \"edges\": [[1, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9]]}\n]"
+  },
+  "patch_20deg_fib20_070": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_078": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_124": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [\n        [1, 2],\n        [2, 3],\n        [3, 4],\n        [4, 5]\n    ]\n], [\n    {\"label\": \"bird\", \"edges\": [\n        [1, 2],\n        [2, 3],\n        [3, 4],\n        [4, 5]\n    ]\n], [\n    {\"label\": \"bird\", \"edges\": [\n        [1, 2],\n        [2, 3],\n        [3, 4],\n        [4, 5]\n    ]\n], [\n    {\"label\": \"bird\", \"edges\": [\n        [1, 2],\n        [2, 3],\n        [3, 4],\n        [4, 5]\n    ]\n], [\n    {\"label\": \"bird\", \"edges\": [\n        [1, 2],\n        [2, 3],\n        [3, 4],\n        [4, 5]\n    ]\n]\n]"
+  },
+  "patch_20deg_fib20_158": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6]]},\n    {\"label\": \"bird\", \"edges\": [[2, 7]]},\n    {\"label\": \"bird\", \"edges\": [[3, 8]]},\n    {\"label\": \"bird\", \"edges\": [[4, 9]]}\n]"
+  },
+  "patch_20deg_fib20_159": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_010": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_016": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 68]]},\n    {\"label\": \"bird\", \"edges\": [[2, 68]]},\n    {\"label\": \"fish\", \"edges\": [[3, 68]]},\n    {\"label\": \"fish\", \"edges\": [[4, 68]]}\n]"
+  },
+  "patch_20deg_fib20_035": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_048": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6]]},\n    {\"label\": \"bird\", \"edges\": [[2, 7]]},\n    {\"label\": \"bird\", \"edges\": [[3, 8]]},\n    {\"label\": \"bird\", \"edges\": [[4, 9]]}\n]"
+  },
+  "patch_20deg_fib20_116": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_20deg_fib20_145": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "shark",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"shark\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_35deg_ursa_major_dipper": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_sagittarius_scorpius": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [1, 2, 3, 4]},\n    {\"label\": \"bird\", \"edges\": [1, 2, 5, 6]},\n    {\"label\": \"bird\", \"edges\": [1, 2, 7, 8]},\n    {\"label\": \"bird\", \"edges\": [1, 2, 9, 10]},\n    {\"label\": \"bird\", \"edges\": [1, 2, 11, 12]},\n    {\"label\": \"bird\", \"edges\": [1, 2, 13, 14]},\n    {\"label\": \"bird\", \"edges\": [1, 2, 15, 16]},\n    {\"label\": \"bird\", \"edges\": [1, 2, 17, 18]},\n    {\"label\": \"bird\", \"edges\": [1, 2, 19, 20]},\n    {\"label\": \"bird\", \"edges\": [1, 2, 21, 22]},\n    {\"label\": \"bird\", \"edges\": [1, 2,"
+  },
+  "patch_35deg_scorpius_hook": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_35deg_orion_taurus": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_cassiopeia_perseus": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_cygnus_lyra_aquila": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seabird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seabream\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]}\n]"
+  },
+  "patch_35deg_crux_centaurus": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "ship",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"ship\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_35deg_leo_sickle": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_aquarius_capricornus": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 13,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9], [9, 10]]},\n    {\"label\": \"bird\", \"edges\": [[1, 11], [11, 12]]},\n    {\"label\": \"bird\", \"edges\": [[1, 13], [13, 14]]}\n]"
+  },
+  "patch_35deg_gemini_auriga": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_pegasus_andromeda": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seabird",
+        "edges": [
+          [
+            0,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\n        \"label\": \"bird\",\n        \"edges\": [\n            [1, 2],\n            [2, 3],\n            [3, 4],\n            [4, 5]\n        ]\n    },\n    {\n        \"label\": \"fish\",\n        \"edges\": [\n            [1, 6],\n            [6, 7],\n            [7, 8],\n            [8, 9]\n        ]\n    },\n    {\n        \"label\": \"seagull\",\n        \"edges\": [\n            [1, 10],\n            [10, 11],\n            [11, 12],\n            [12, 13]\n        ]\n    },\n    {\n        \"label\": \"seabird\",\n        \"edges\": [\n            [1, 14],\n            [14, 15],\n            [15, 16],\n            [16, 17]\n        ]\n    },\n    {\n        \"label\": \"seagull\",\n        \"edges\": [\n            [1, 18],\n            [18, 19],\n            [19, 20],\n            [20, 21]\n        ]\n    }\n]"
+  },
+  "patch_35deg_virgo_corvus": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_024": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_045": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ]
+        ],
+        "score": 0.25
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 19,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 4
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 9], [9, 10], [10, 11], [11, 12]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 13], [13, 14], [14, 15], [15, 16]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 17], [17, 18], [18, 19], [19, 20]]}\n]"
+  },
+  "patch_35deg_fib35_037": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_016": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 8,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6]]},\n    {\"label\": \"bird\", \"edges\": [[1, 7]]},\n    {\"label\": \"bird\", \"edges\": [[1, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9]]}\n]"
+  },
+  "patch_35deg_fib35_032": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_028": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8], [8, 9]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 10], [10, 11], [11, 12], [12, 13]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 14], [14, 15], [15, 16], [16, 17]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 18], [18, 19], [19, 20], [20, 21]]}\n]"
+  },
+  "patch_35deg_fib35_075": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_020": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 14,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9], [9, 10], [10, 11]]},\n    {\"label\": \"bird\", \"edges\": [[1, 12], [12, 13]]},\n    {\"label\": \"bird\", \"edges\": [[1, 14], [14, 15]]}\n]"
+  },
+  "patch_35deg_fib35_078": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_083": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"ship\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"dolphin\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]}\n]"
+  },
+  "patch_35deg_fib35_062": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_011": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"dolphin\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"ship\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]}\n]"
+  },
+  "patch_35deg_fib35_039": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 16,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 9], [9, 10], [10, 11]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 12], [12, 13], [13, 14]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 15], [15, 16], [16, 17]]}\n]"
+  },
+  "patch_35deg_fib35_010": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_085": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_002": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 13,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9], [9, 10]]},\n    {\"label\": \"bird\", \"edges\": [[1, 11], [11, 12]]},\n    {\"label\": \"bird\", \"edges\": [[1, 13], [13, 14]]}\n]"
+  },
+  "patch_35deg_fib35_031": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "ship",
+        "edges": [
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "boat",
+        "edges": [
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ]
+        ],
+        "score": 0.25
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 19,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 4
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 9], [9, 10], [10, 11], [11, 12]]},\n    {\"label\": \"ship\", \"edges\": [[1, 13], [13, 14], [14, 15], [15, 16]]},\n    {\"label\": \"boat\", \"edges\": [[1, 17], [17, 18], [18, 19], [19, 20]]}\n]"
+  },
+  "patch_35deg_fib35_072": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_093": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"dolphin\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"ship\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]}\n]"
+  },
+  "patch_35deg_fib35_074": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_038": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_040": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ]
+        ],
+        "score": 0.25
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 19,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 4
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9], [9, 10], [10, 11], [11, 12]]},\n    {\"label\": \"bird\", \"edges\": [[1, 13], [13, 14], [14, 15], [15, 16]]},\n    {\"label\": \"bird\", \"edges\": [[1, 17], [17, 18], [18, 19], [19, 20]]}\n]"
+  },
+  "patch_35deg_fib35_047": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_066": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n]"
+  },
+  "patch_35deg_fib35_015": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 5,
+      "invalid_edge_rate": 0.25,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[-1, 1], [2, 3], [4, 5], [6, 7]]},\n    {\"label\": \"fish\", \"edges\": [[-1, 2], [3, 4], [5, 6], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[-1, 2], [3, 4], [5, 6], [7, 8]]},\n    {\"label\": \"seabird\", \"edges\": [[-1, 2], [3, 4], [5, 6], [7, 8]]},\n    {\"label\": \"ship\", \"edges\": [[-1, 2], [3, 4], [5, 6], [7, 8]]}\n]"
+  },
+  "patch_35deg_fib35_007": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_027": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]}\n]"
+  },
+  "patch_35deg_fib35_061": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_009": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 13,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 9], [9, 10]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 11], [11, 12]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 13], [13, 14]]}\n]"
+  },
+  "patch_35deg_fib35_081": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_050": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_073": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ]
+        ],
+        "score": 0.25
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 19,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 4
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9], [9, 10], [10, 11], [11, 12]]},\n    {\"label\": \"bird\", \"edges\": [[1, 13], [13, 14], [14, 15], [15, 16]]},\n    {\"label\": \"bird\", \"edges\": [[1, 17], [17, 18], [18, 19], [19, 20]]}\n]"
+  },
+  "patch_35deg_fib35_025": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_029": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ]
+        ],
+        "score": 0.25
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 19,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 4
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 9], [9, 10], [10, 11], [11, 12]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 13], [13, 14], [14, 15], [15, 16]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 17], [17, 18], [18, 19], [19, 20]]}\n]"
+  },
+  "patch_35deg_fib35_005": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_021": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 13,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 9], [9, 10]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 11], [11, 12]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 13], [13, 14]]}\n]"
+  },
+  "patch_35deg_fib35_023": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 16,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 10], [10, 11], [11, 12]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 13], [13, 14], [14, 15]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 17], [17, 18], [18, 19]]}\n]"
+  },
+  "patch_35deg_fib35_086": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_065": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 16,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 10], [10, 11], [11, 12]]},\n    {\"label\": \"bird\", \"edges\": [[1, 14], [14, 15], [15, 16]]},\n    {\"label\": \"bird\", \"edges\": [[1, 18], [18, 19], [19, 20]]}\n]"
+  },
+  "patch_35deg_fib35_022": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_057": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ]
+        ],
+        "score": 0.25
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 19,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 4
+    },
+    "raw_output": " [\n    {\n        \"label\": \"bird\",\n        \"edges\": [\n            [1, 2],\n            [2, 3],\n            [3, 4],\n            [4, 5]\n        ]\n    },\n    {\n        \"label\": \"fish\",\n        \"edges\": [\n            [1, 6],\n            [6, 7],\n            [7, 8]\n        ]\n    },\n    {\n        \"label\": \"seagull\",\n        \"edges\": [\n            [1, 9],\n            [9, 10],\n            [10, 11],\n            [11, 12]\n        ]\n    },\n    {\n        \"label\": \"seagull\",\n        \"edges\": [\n            [1, 13],\n            [13, 14],\n            [14, 15],\n            [15, 16]\n        ]\n    },\n    {\n        \"label\": \"seagull\",\n        \"edges\": [\n            [1, 17],\n            [17, 18],\n            [18, 19],\n            [19, 20]\n        ]\n    }\n]"
+  },
+  "patch_35deg_fib35_035": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_041": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 13,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 9], [9, 10]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 11], [11, 12]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 13], [13, 14]]}\n]"
+  },
+  "patch_35deg_fib35_033": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_055": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_068": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"ship\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"dolphin\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]}\n]"
+  },
+  "patch_35deg_fib35_017": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_052": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 13,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9], [9, 10]]},\n    {\"label\": \"bird\", \"edges\": [[1, 11], [11, 12]]},\n    {\"label\": \"bird\", \"edges\": [[1, 13], [13, 14]]}\n]"
+  },
+  "patch_35deg_fib35_090": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]}\n]"
+  },
+  "patch_35deg_fib35_092": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_013": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 12,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7]]},\n    {\"label\": \"bird\", \"edges\": [[1, 8], [8, 9]]},\n    {\"label\": \"bird\", \"edges\": [[1, 10], [10, 11]]},\n    {\"label\": \"bird\", \"edges\": [[1, 12], [12, 13]]}\n]"
+  },
+  "patch_35deg_fib35_056": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_049": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_089": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"dolphin\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"ship\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]}\n]"
+  },
+  "patch_35deg_fib35_026": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 13,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 9], [9, 10]]},\n    {\"label\": \"ship\", \"edges\": [[1, 11], [11, 12]]},\n    {\"label\": \"sailboat\", \"edges\": [[1, 13], [13, 14]]}\n]"
+  },
+  "patch_35deg_fib35_046": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_064": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"11\", \"edges\": [1, 11]},\n    {\"label\": \"14\", \"edges\": [14, 1]},\n    {\"label\": \"19\", \"edges\": [19, 1]},\n    {\"label\": \"23\", \"edges\": [23, 1]},\n    {\"label\": \"27\", \"edges\": [27, 1]},\n    {\"label\": \"38\", \"edges\": [38, 1]},\n    {\"label\": \"41\", \"edges\": [41, 1]},\n    {\"label\": \"45\", \"edges\": [45, 1]},\n    {\"label\": \"53\", \"edges\": [53, 1]},\n    {\"label\": \"59\", \"edges\": [59, 1]},\n    {\"label\": \"62\", \"edges\": [62, 1]},\n    {\"label\": \"65\", \"edges\": [65, 1]},\n    {\"label\": \"67\", \"edges\": [67, 1]},\n    {\"label\": \"71\", \"edges\": ["
+  },
+  "patch_35deg_fib35_051": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_087": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 5,
+      "invalid_edge_rate": 0.25,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[-1, 1], [2, 3], [4, 5], [6, 7]]},\n    {\"label\": \"bird\", \"edges\": [[-1, 2], [3, 4], [5, 6], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[-1, 3], [2, 4], [5, 6], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[-1, 4], [2, 5], [6, 7], [8, 9]]},\n    {\"label\": \"bird\", \"edges\": [[-1, 5], [2, 6], [7, 8], [9, 10]]}\n]"
+  },
+  "patch_35deg_fib35_042": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_054": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_058": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "dolphin",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "ship",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"dolphin\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"ship\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]}\n]"
+  },
+  "patch_35deg_fib35_076": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_000": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\","
+  },
+  "patch_35deg_fib35_043": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_063": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "fish",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"fish\", \"edges\": [[1, 6], [6, 7], [7, 8], [8, 9]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 10], [10, 11], [11, 12], [12, 13]]},\n    {\"label\": \"seagull\", \"edges\": [[13, 14], [14, 15], [15, 16], [16, 17]]},\n    {\"label\": \"seagull\", \"edges\": [[17, 18], [18, 19], [19, 20], [20, 21]]}\n]"
+  },
+  "patch_35deg_fib35_082": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 13,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9], [9, 10]]},\n    {\"label\": \"bird\", \"edges\": [[1, 11], [11, 12]]},\n    {\"label\": \"bird\", \"edges\": [[1, 13], [13, 14]]}\n]"
+  },
+  "patch_35deg_fib35_006": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_048": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_088": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 16,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 9], [9, 10], [10, 11]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 12], [12, 13], [13, 14]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 15], [15, 16], [16, 17]]}\n]"
+  },
+  "patch_35deg_fib35_044": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"ship\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"boat\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]}\n]"
+  },
+  "patch_35deg_fib35_091": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_094": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 16,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 10], [10, 11], [11, 12]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 13], [13, 14], [14, 15]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 17], [17, 18], [18, 19]]}\n]"
+  },
+  "patch_35deg_fib35_080": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_069": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_095": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"fish\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"seagull\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"dolphin\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]},\n    {\"label\": \"ship\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3, u_4, v_4]}\n]"
+  },
+  "patch_35deg_fib35_001": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_014": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\","
+  },
+  "patch_35deg_fib35_036": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]},\n    {\"label\": \"bird\", \"edges\": [u_1, v_1, u_2, v_2, u_3, v_3]}\n]"
+  },
+  "patch_35deg_fib35_003": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_077": {
+    "predictions": [
+      {
+        "label": "bird",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 13,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 1
+    },
+    "raw_output": " [\n    {\"label\": \"bird\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"bird\", \"edges\": [[1, 6], [6, 7], [7, 8]]},\n    {\"label\": \"bird\", \"edges\": [[1, 9], [9, 10]]},\n    {\"label\": \"bird\", \"edges\": [[1, 11], [11, 12]]},\n    {\"label\": \"bird\", \"edges\": [[1, 13], [13, 14]]}\n]"
+  },
+  "patch_35deg_fib35_079": {
+    "predictions": [],
+    "diagnostics": {
+      "json_parse_failed": 1.0,
+      "raw_edges_total": 0,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 0
+    },
+    "raw_output": ""
+  },
+  "patch_35deg_fib35_012": {
+    "predictions": [
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "score": 1.0
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "score": 0.5
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "score": 0.3333
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "score": 0.25
+      },
+      {
+        "label": "seagull",
+        "edges": [
+          [
+            0,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "score": 0.2
+      }
+    ],
+    "diagnostics": {
+      "json_parse_failed": 0.0,
+      "raw_edges_total": 20,
+      "invalid_edges_count": 0,
+      "invalid_edge_rate": 0.0,
+      "valid_shapes_emitted": 5
+    },
+    "raw_output": " [\n    {\"label\": \"seagull\", \"edges\": [[1, 2], [2, 3], [3, 4], [4, 5]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 6], [6, 7], [7, 8], [8, 9]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 10], [10, 11], [11, 12], [12, 13]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 14], [14, 15], [15, 16], [16, 17]]},\n    {\"label\": \"seagull\", \"edges\": [[1, 18], [18, 19], [19, 20], [20, 21]]}\n]"
+  }
+}

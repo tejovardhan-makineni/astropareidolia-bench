@@ -1,0 +1,107 @@
+{
+  "num_participants": 22,
+  "num_items": 60,
+  "total_paired_judgments": 1320,
+  "missing_responses": 0,
+  "astroweaver_wins": 776,
+  "human_cultural_wins": 203,
+  "ties": 341,
+  "astroweaver_win_fraction_all": 0.5879,
+  "human_win_fraction_all": 0.1538,
+  "tie_fraction_all": 0.2583,
+  "astroweaver_strict_decisive_win_rate": 0.7926,
+  "astroweaver_decisive_twoway_ci95": [
+    0.7161,
+    0.8621
+  ],
+  "astroweaver_preference_tie_split": 0.717,
+  "astroweaver_preference_rater_ci95": [
+    0.6879,
+    0.7455
+  ],
+  "astroweaver_preference_twoway_ci95": [
+    0.6534,
+    0.778
+  ],
+  "raters_preferring_astroweaver": 22,
+  "rater_min_tie_split": 0.5417,
+  "rater_max_tie_split": 0.825,
+  "p_rater_exact_sign_test": 4.768e-07,
+  "items_with_astroweaver_majority_of_60": 51,
+  "items_with_human_majority_of_60": 9,
+  "p_item_wilcoxon_two_sided": 1.924e-08,
+  "human_favored_items": [
+    {
+      "item_id": "AP_SURVEY_16",
+      "tie_split_ai_score": 0.4091,
+      "ai_concept": "mountain",
+      "human_concept": "Fish",
+      "human_culture": "anutan",
+      "human_original_name": "Crevalle-like Fish"
+    },
+    {
+      "item_id": "AP_SURVEY_28",
+      "tie_split_ai_score": 0.3409,
+      "ai_concept": "lightning",
+      "human_concept": "Scorpion",
+      "human_culture": "aztec",
+      "human_original_name": "Scorpion face"
+    },
+    {
+      "item_id": "AP_SURVEY_36",
+      "tie_split_ai_score": 0.4773,
+      "ai_concept": "snake",
+      "human_concept": "Axe",
+      "human_culture": "anutan",
+      "human_original_name": "Adze"
+    },
+    {
+      "item_id": "AP_SURVEY_43",
+      "tie_split_ai_score": 0.3409,
+      "ai_concept": "bear",
+      "human_concept": "Sailboat",
+      "human_culture": "bugis",
+      "human_original_name": "Ship"
+    },
+    {
+      "item_id": "AP_SURVEY_45",
+      "tie_split_ai_score": 0.3409,
+      "ai_concept": "bathtub",
+      "human_concept": "Hand",
+      "human_culture": "arabic_ancient",
+      "human_original_name": "The short hand"
+    },
+    {
+      "item_id": "AP_SURVEY_53",
+      "tie_split_ai_score": 0.25,
+      "ai_concept": "dog",
+      "human_concept": "Pliers",
+      "human_culture": "anutan",
+      "human_original_name": "The Tongs"
+    },
+    {
+      "item_id": "AP_SURVEY_54",
+      "tie_split_ai_score": 0.3864,
+      "ai_concept": "dog",
+      "human_concept": "Cow",
+      "human_culture": "arabic_al-sufi",
+      "human_original_name": "Taurus"
+    },
+    {
+      "item_id": "AP_SURVEY_58",
+      "tie_split_ai_score": 0.1818,
+      "ai_concept": "train",
+      "human_concept": "Boomerang",
+      "human_culture": "chinese",
+      "human_original_name": "Celestial Hook"
+    },
+    {
+      "item_id": "AP_SURVEY_59",
+      "tie_split_ai_score": 0.2955,
+      "ai_concept": "key",
+      "human_concept": "Palm Tree",
+      "human_culture": "lokono",
+      "human_original_name": "Spirit of the awara palm"
+    }
+  ]
+}

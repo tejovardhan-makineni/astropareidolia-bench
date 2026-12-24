@@ -1,0 +1,36 @@
+# Raw upstream caches (rebuilt deterministically via ./reproduce.sh)
+data/raw/
+
+# Large model checkpoints & intermediate evaluation stage caches
+results/*.pt
+results/rq1_stage_cache_*.json
+results/rq1_patch_predictions.json
+
+# Raw Google Form download exports containing submission timestamps (use anonymized human_eval/human_survey_responses_n22.csv)
+Night-Sky Star Pattern Recognition Survey*
+
+# Duplicate raster figure previews (vector PDFs in paper/figures/*.pdf are tracked)
+paper/figures/*.png
+
+# Internal authoring checklists, review scratchpads, and LaTeX build artifacts
+reviews/
+HUMAN_TODOS.md
+VENUE_BRIEF.md
+venue_profile.json
+DATA_AND_DEPLOYMENT_PLAN.md
+EXPERIMENT_MATRIX.md
+IDEAS_TRACKER.csv
+IDEAS_TRACKER.md
+ideas_tracker.json
+claim_evidence_ledger.json
+paper/main_preview.tex
+paper/main_preview.pdf
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+.DS_Store
+*/.DS_Store
+__pycache__/
+*.pyc
